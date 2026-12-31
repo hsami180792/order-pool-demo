@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T09:48Z",
+ "updated": "2026-12-31T09:51Z",
  "log": [
   "TED open orders: 30 notices",
   "UK tender: 352 releases read, 1 match",
   "TED awards: 364 notices",
-  "UK award: 2935 releases read, 9 match",
+  "UK award: 210 releases read, 0 match",
   "251 winning companies; 324 rows without a company form left out",
-  "Company websites: 18 read, 0 have a supplier or sourcing page",
+  "Company websites: 0 read, 0 have a supplier or sourcing page",
   "Web search: off (no BRAVE_KEY secret)"
  ],
  "orders": [
@@ -24,60 +24,9 @@
    "text": "1. Postępowanie o udzielenie zamówienia publicznego prowadzone jest w trybie przetargu nieograniczonego, na podstawie art. 132 ustawy z dnia 11 września 2019 r. Prawo zamówień publicznych (t.j. Dz. U. z 2026 r., poz. 793), zwanej dalej „ustawą Pzp”, przepisów wykonawczych wydanych na jej podstawie oraz Kodeksu Cywilnego. W zakresie nieuregulowanym niniejszą SWZ zastosowanie mają przepisy ustawy Pzp. 2. Zamawiający, zgodnie z art. 139 ustawy Pzp, przewiduje odwróconą kolejność czynności, tj. może",
    "pieces": null,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/865444-2026"
-  },
-  {
-   "title": "Poland – Special clothing and accessories – Dostawa elementów umundurowania leśnika.",
-   "buyer": "Zakład Usługowo-Produkcyjny Lasów Państwowych (ZUP LP w Łodzi)",
-   "country": "Poland",
-   "products": [
-    "sweat"
-   ],
-   "deadline": "2027-01-11",
-   "date": "2026-12-11",
-   "value": null,
-   "currency": "",
-   "text": "Przedmiotem zamówienia jest dostawa elementów umundurowania leśnika na potrzeby jednostek organizacyjnych Lasów Państwowych na terenie RP. Opis przedmiotu zamówienia został zawarty w załączniku nr 2 do SWZ. Ilości asortymentu określono w Załączniku nr 1 (formularz ofertowy). Podane ilości przedmiotu zamówienia stanowią maksymalne ilości przedmiotu zamówienia, jakie może zamówić Zamawiający i służą do porównania i oceny ofert. Warunki realizacji zamówienia zawarto w Załączniku nr 10 do SWZ - proj",
-   "pieces": null,
-   "certs": [],
-   "source": "EU TED",
-   "url": "https://ted.europa.eu/en/notice/-/detail/864246-2026"
-  },
-  {
-   "title": "Spain – Clothing, footwear, luggage articles and accessories – La adquisición, con cargo al ejercicio presupuestario 2027 y 2028, de la uniformidad, material y equipos necesarios para dotar al persona",
-   "buyer": "Jefatura de Asuntos Económicos de la Guardia Civil",
-   "country": "Spain",
-   "products": [
-    "tshirt"
-   ],
-   "deadline": "2027-01-11",
-   "date": "2026-12-02",
-   "value": 386000,
-   "currency": "EUR",
-   "text": "La adquisición, con cargo al ejercicio presupuestario 2027 y 2028, de la uniformidad, material y equipos necesarios para dotar al personal especialista del Servicio de desactivación de explosivos y subsuelo en adelante SEDEX NRBQ (TEDAX) y SUBSUELO de la Guardia Civil. LOTE 1: Prendas antiestáticas SEDEX NRBQ (TEDAX). LOTE 2: Uniforme ignífugo Sedex Nrbq (TEDAX). LOTE 3: Cazadora técnica Sedex Nrbq (TEDAX). LOTE 4: Monos Sedex Nrbq (SUBSUELO) LOTE 5: Kit de arrastre Sedex Nrbq (TEDAX)",
-   "pieces": null,
-   "certs": [],
-   "source": "EU TED",
-   "url": "https://ted.europa.eu/en/notice/-/detail/835429-2026"
-  },
-  {
-   "title": "Cyprus – T-shirts and shirts – Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών - ΓΛ 10/2026",
-   "buyer": "Γενικό Λογιστήριο Δημοκρατίας",
-   "country": "Cyprus",
-   "products": [
-    "sweat",
-    "tshirt"
-   ],
-   "deadline": "2027-01-11",
-   "date": "2026-11-25",
-   "value": null,
-   "currency": "EUR",
-   "text": "Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός",
-   "pieces": null,
-   "certs": [],
-   "source": "EU TED",
-   "url": "https://ted.europa.eu/en/notice/-/detail/820171-2026"
   },
   {
    "title": "Poland – Special clothing and accessories – Dostawa elementów umundurowania leśnika.",
@@ -93,6 +42,7 @@
    "text": "Przedmiotem zamówienia jest dostawa elementów umundurowania leśnika na potrzeby jednostek organizacyjnych Lasów Państwowych na terenie RP. Opis przedmiotu zamówienia został zawarty w załączniku nr 2 do SWZ. Ilości asortymentu określono w Załączniku nr 1 (formularz ofertowy). Podane ilości przedmiotu zamówienia stanowią maksymalne ilości przedmiotu zamówienia, jakie może zamówić Zamawiający i służą do porównania i oceny ofert. Warunki realizacji zamówienia zawarto w Załączniku nr 10 do SWZ - proj",
    "pieces": null,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/910318-2026"
   },
@@ -110,6 +60,7 @@
    "text": "Aanbesteding voor de levering en het beheer van representatieve bedrijfskleding voor vrijwilligers en optioneel medewerkers met een publieksfunctie. SKD beoogt met deze aanbesteding een betrouwbare, duurzame en gebruiksvriendelijke totaaloplossing te realiseren. De raamovereenkomst heeft een geraamde waarde van ca. EUR 515.000,- uitgaande van de maximale contractduur van zes (6) jaren. Hiernaast heeft de raamovereenkomst een maximale waarde van EUR 600.000,-. Bovenstaande waarden zijn geraamd en",
    "pieces": null,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/753783-2026"
   },
@@ -127,25 +78,11 @@
    "text": "The Scottish Government, acting through Marine Directorate, invites tenders for a Framework Agreement for the supply of personal protective equipment (PPE) as part of Marine Directorate’s commitment to meeting health and safety requirements for its staff.\nThis will be a single party supply Framework agreement.",
    "pieces": null,
    "certs": [],
+   "special": [
+    "protective clothing certificate"
+   ],
    "source": "UK Find a Tender",
    "url": "https://www.find-tender.service.gov.uk/Notice/112584-2026"
-  },
-  {
-   "title": "Lithuania – Polo shirts – Vasariniai marškinėliai trump. rankovėmis (polo)",
-   "buyer": "Viešojo saugumo tarnyba prie Vidaus reikalų ministerijos",
-   "country": "Lithuania",
-   "products": [
-    "polo"
-   ],
-   "deadline": "2027-01-14",
-   "date": "2026-12-14",
-   "value": null,
-   "currency": "",
-   "text": "Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt. Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt.",
-   "pieces": 980,
-   "certs": [],
-   "source": "EU TED",
-   "url": "https://ted.europa.eu/en/notice/-/detail/866572-2026"
   },
   {
    "title": "Norway – Presents and rewards – Profiling, advertising and gift items.",
@@ -161,43 +98,9 @@
    "text": "The aim of the procurement is to enter into a framework agreement with one tenderer for the delivery of promotional and gift items with a print and/or logo for NTNU. The products are used for events, distribution to students, collaboration partners, gifts for employees and for representation. The aim of the procurement is to enter into a framework agreement with one tenderer for the delivery of promotional and gift items with a print and/or logo for NTNU. The products are used for events, distri",
    "pieces": null,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/820926-2026"
-  },
-  {
-   "title": "Italy – T-shirts – Fornitura di n. 120.000 magliette di tipo polo certificati come DPI di II categoria conformemente al regolamento UE 2016/425",
-   "buyer": "DIREZIONE CENTRALE PER I BENI, LE RISORSE STRUMENTALI E LO SVILUPPO TECNOLOGICO",
-   "country": "Italy",
-   "products": [
-    "polo",
-    "tshirt"
-   ],
-   "deadline": "2027-01-15",
-   "date": "2026-10-26",
-   "value": 4200000,
-   "currency": "EUR",
-   "text": "Fornitura di n. 120.000 magliette di tipo polo certificati come DPI di II categoria conformemente al regolamento UE 2016/425 PROCEDURA APERTA TELEMATICA PER L’AFFIDAMENTO DELLA FORNITURA DI N. 120.000 MAGLIETTE POLO CERTIFICATI COME DPI DI II CATEGORIA CONFORMEMENTE AL REGOLAMENTO UE 2016/425, DA AGGIUDICARE CON IL CRITERIO DELLA OFFERTA ECONOMICAMENTE PIU’ VANTAGGIOSA AI SENSI DELL’ART. 108, CO. 2 DEL D. LGS. 31 MARZO 2023, N. 36 E S.M.I.",
-   "pieces": 120000,
-   "certs": [],
-   "source": "EU TED",
-   "url": "https://ted.europa.eu/en/notice/-/detail/739023-2026"
-  },
-  {
-   "title": "Poland – Information and promotion products – Postępowanie o zawarcie umowy ramowej na dostawy materiałów promocyjnych",
-   "buyer": "Bank Gospodarstwa Krajowego",
-   "country": "Poland",
-   "products": [
-    "tshirt"
-   ],
-   "deadline": "2027-01-18",
-   "date": "2026-12-21",
-   "value": null,
-   "currency": "",
-   "text": "Przedmiotem zamówienia jest zawarcie umowy ramowej na dostawy upominków, materiałów promocyjnych, reklamowych, informacyjnych i eventowych (dalej również „Produkty”) na zasadach określonych w Umowie Ramowej oraz Zamówieniach Wykonawczych udzielanych na jej podstawie. Opis przedmiotu zamówienia, obejmujący katalog dostaw oraz wymagania dotyczące ich realizacji, określa Załącznik nr 1 do SWZ – Opis Przedmiotu Zamówienia (OPZ). Zasady przeprowadzania i udzielania Zamówień Wykonawczych oraz warunki ",
-   "pieces": null,
-   "certs": [],
-   "source": "EU TED",
-   "url": "https://ted.europa.eu/en/notice/-/detail/887061-2026"
   },
   {
    "title": "Germany – Clothing, footwear, luggage articles and accessories – Lieferung von Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2027",
@@ -214,8 +117,27 @@
    "text": "Lieferung von Kleidung einschließlich Schuhwerk sowie weiteren Ausstattungsgegenständen für die in die Thüringer Justizvollzugseinrichtungen aufgenommenen Gefangenen, Arrestierten und Untergebrachten anhand der Leistungsbeschreibung (LB GB 2027) im Haushaltsjahr 2027 Lieferung von Arbeitspullovern gemäß der Leistungsbeschreibung (LB) für die zu liefernde Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2027 (LB GB 2027) in den geforderten Mengen und Größen ",
    "pieces": null,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/805267-2026"
+  },
+  {
+   "title": "Poland – Information and promotion products – Postępowanie o zawarcie umowy ramowej na dostawy materiałów promocyjnych",
+   "buyer": "Bank Gospodarstwa Krajowego",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "deadline": "2027-01-18",
+   "date": "2026-12-21",
+   "value": null,
+   "currency": "",
+   "text": "Przedmiotem zamówienia jest zawarcie umowy ramowej na dostawy upominków, materiałów promocyjnych, reklamowych, informacyjnych i eventowych (dalej również „Produkty”) na zasadach określonych w Umowie Ramowej oraz Zamówieniach Wykonawczych udzielanych na jej podstawie. Opis przedmiotu zamówienia, obejmujący katalog dostaw oraz wymagania dotyczące ich realizacji, określa Załącznik nr 1 do SWZ – Opis Przedmiotu Zamówienia (OPZ). Zasady przeprowadzania i udzielania Zamówień Wykonawczych oraz warunki ",
+   "pieces": null,
+   "certs": [],
+   "special": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/887061-2026"
   },
   {
    "title": "Bulgaria – Garments – Изработка и доставка на униформено облекло за служителите на Столичен Инспекторат към Столична община",
@@ -231,6 +153,7 @@
    "text": "Доставка на униформено облекло с отличителен знак за служителите на Столичен инспекторат (370 души): 1. Сако есен/зима – прогнозно количество от 370 броя; 2. Сако пролет/лято - прогнозно количество от 370 броя; 3. Тениска с къс ръкав и якичка с копчета- тип поло тишърт (по два броя за служител) - прогнозно количество от 740 броя. Доставка на униформено облекло с отличителен знак за служителите на Столичен инспекторат (370 души): 1. Сако есен/зима – прогнозно количество от 370 броя; 2. Сако проле",
    "pieces": 740,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/883722-2026"
   },
@@ -249,6 +172,7 @@
    "text": "Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός",
    "pieces": null,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/891055-2026"
   },
@@ -266,6 +190,9 @@
    "text": "La adquisición, con cargo al ejercicio presupuestario 2027 y 2028, de la uniformidad, material y equipos necesarios para dotar al personal especialista del Servicio de desactivación de explosivos y subsuelo en adelante SEDEX NRBQ (TEDAX) y SUBSUELO de la Guardia Civil. LOTE 1: Prendas antiestáticas SEDEX NRBQ (TEDAX). LOTE 2: Uniforme ignífugo Sedex Nrbq (TEDAX). LOTE 3: Cazadora técnica Sedex Nrbq (TEDAX). LOTE 4: Monos Sedex Nrbq (SUBSUELO) LOTE 5: Kit de arrastre Sedex Nrbq (TEDAX)",
    "pieces": null,
    "certs": [],
+   "special": [
+    "flame-resistant fabric"
+   ],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/868955-2026"
   },
@@ -283,8 +210,27 @@
    "text": "Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt. Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt.",
    "pieces": 980,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/883365-2026"
+  },
+  {
+   "title": "Spain – Occupational clothing, special workwear and accessories – Acuerdo marco para el suministro de prendas de vestuario para el personal laboral de la Confederación Hidrográfica del Ebro. Anualidad",
+   "buyer": "Presidencia de la Confederación Hidrográfica del Ebro",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "deadline": "2027-02-01",
+   "date": "2026-12-21",
+   "value": 586665,
+   "currency": "EUR",
+   "text": "Procedimiento acuerdo marco Lote 1 Ropa de vestir, trabajo y complementos Lote 2 Calzado técnico lote 3 Calzado de trabajo Lote 4 prendas técnicas Lote 5 Prendas de punto",
+   "pieces": null,
+   "certs": [],
+   "special": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/885217-2026"
   },
   {
    "title": "Greece – Work gloves – ΠΡΟΜΗΘΕΙΑ ΜΕΣΩΝ ΑΤΟΜΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ",
@@ -301,25 +247,9 @@
    "text": "ΠΡΟΜΗΘΕΙΑ ΜΕΣΩΝ ΑΤΟΜΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ ΤΜΗΜΑ 1: Γάντια δερματοπάνινα (1.1) ζεύγος ΤΜΗΜΑ 2: Γάντια από PVC (1.2) ζεύγος ΤΜΗΜΑ 3: Γάντια από νιτρίλιο (1.3) ζεύγος ΤΜΗΜΑ 4: Γάντια από ύφασμα & νιτρίλιο (1.4) ζεύγος ΤΜΗΜΑ 5: Γάντια συγκολλητών (1.5) ζεύγος ΤΜΗΜΑ 6: Γάντια μονωτικά (1.6) ζεύγος ΤΜΗΜΑ 7: Γάντια δικυκλιστών (1.7) ζεύγος ΤΜΗΜΑ 8: Κράνος ασφαλείας (2.1) ΤΜΗΜΑ 9: Κράνος δικυκλιστών (2.2) ΤΜΗΜΑ 10: Κράνος με ασπίδιο από ηλεκτρικό τόξο (2.3) ΤΜΗΜΑ 11: Γυαλιά κλειστού τύπου googgles (3.1) ΤΜΗΜΑ",
    "pieces": null,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/900229-2026"
-  },
-  {
-   "title": "Spain – Occupational clothing, special workwear and accessories – Acuerdo marco para el suministro de prendas de vestuario para el personal laboral de la Confederación Hidrográfica del Ebro. Anualidad",
-   "buyer": "Presidencia de la Confederación Hidrográfica del Ebro",
-   "country": "Spain",
-   "products": [
-    "polo"
-   ],
-   "deadline": "2027-02-01",
-   "date": "2026-12-21",
-   "value": 586665,
-   "currency": "EUR",
-   "text": "Procedimiento acuerdo marco Lote 1 Ropa de vestir, trabajo y complementos Lote 2 Calzado técnico lote 3 Calzado de trabajo Lote 4 prendas técnicas Lote 5 Prendas de punto",
-   "pieces": null,
-   "certs": [],
-   "source": "EU TED",
-   "url": "https://ted.europa.eu/en/notice/-/detail/885217-2026"
   },
   {
    "title": "Croatia – Shirts – Odora i obuća za ovlaštene carinske službenike",
@@ -336,6 +266,7 @@
    "text": "Predmet nabave je odora za ovlaštene carinske službenike (majice, hlače ljetne, cipele niske, cipele brodarice, veste, kape vunene, košulje, rukavice, kombinezoni), u skladu s Pravilnikom o odorama i civilnoj odjeći ovlaštenih carinskih službenika Ministarstva financija, Carinske uprave (Narodne novine, broj 111/24 i 14/26) i Propisnicima, Troškovnicima, grupama i pojedinim artiklima unutar grupa te ostalim traženim uvjetima naznačenima u ovoj Dokumentaciji. Detaljan opis predmeta nabave nalazi ",
    "pieces": null,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/885059-2026"
   },
@@ -354,6 +285,9 @@
    "text": "Fornitura di n. 120.000 magliette di tipo polo certificati come DPI di II categoria conformemente al regolamento UE 2016/425 6663102 - lotto 1",
    "pieces": 120000,
    "certs": [],
+   "special": [
+    "protective clothing certificate"
+   ],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/898010-2026"
   },
@@ -371,6 +305,9 @@
    "text": "Fornitura di complessive 400.000 magliette tipo polo in polipropilene 6930458 - lotto 1 - Fornitura di 400.000 magliette tipo polo",
    "pieces": 400000,
    "certs": [],
+   "special": [
+    "polypropylene or polyester fabric"
+   ],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/813801-2026"
   },
@@ -388,6 +325,9 @@
    "text": "Die vorliegende Ausschreibung soll zur Vergabe eines Auftrags zur Lieferung von Funktionsunterziehrollis für die Bayerische Polizei und die Bayerische Justiz führen. Bei dem Auftrag handelt es sich um eine Rahmenvereinbarung, die mit einem Wirtschaftsteilnehmer geschlossen wird. Weitere Informationen zum Auftrag sind den Vergabeunterlagen, insbesondere der Leistungsbeschreibung sowie dem Leistungskriterienkatalog des Vergabesystems zu entnehmen. Die vorliegende Ausschreibung soll zur Vergabe ein",
    "pieces": null,
    "certs": [],
+   "special": [
+    "technical fabric"
+   ],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/867744-2026"
   },
@@ -407,6 +347,7 @@
    "text": "Predmetom zákazky je dodanie tovaru – Lesníckeho oblečenia. Podrobné vymedzenie predmetu zákazky je uvedené v súťažných podkladoch. Verejný obstarávateľ požaduje predložiť vzorky výrobkov. Predmetom zákazky je dodanie tovaru – Lesníckeho oblečenia. Podrobné vymedzenie predmetu zákazky je uvedené v súťažných podkladoch. Verejný obstarávateľ požaduje predložiť vzorky výrobkov.",
    "pieces": null,
    "certs": [],
+   "special": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/910927-2026"
   }
@@ -665,7 +606,7 @@
    "title": "Slovakia – Occupational clothing – Pracovné a ochranné odevy",
    "buyer": "Železnice Slovenskej republiky",
    "web": "https://rempo.sk/",
-   "url": "https://ted.europa.eu/en/notice/-/detail/812439-2026",
+   "url": "https://ted.europa.eu/en/notice/-/detail/812765-2026",
    "wins": 4,
    "page": null
   },
