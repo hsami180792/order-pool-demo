@@ -1,0 +1,3558 @@
+{
+ "updated": "2026-12-31T09:42Z",
+ "log": [
+  "TED open orders: 30 notices",
+  "UK tender: 352 releases read, 0 match",
+  "TED awards: 364 notices",
+  "UK award: 2935 releases read, 1 match",
+  "238 winning companies; 316 rows without a company form left out"
+ ],
+ "orders": [
+  {
+   "title": "Poland – Advertising and marketing services – Wykonanie i dostawa materiałów promocyjnych na potrzeby Wydziału Chemicznego PW",
+   "buyer": "Politechnika Warszawska",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "deadline": "2027-01-11",
+   "date": "2026-12-14",
+   "value": null,
+   "currency": "",
+   "text": "1. Postępowanie o udzielenie zamówienia publicznego prowadzone jest w trybie przetargu nieograniczonego, na podstawie art. 132 ustawy z dnia 11 września 2019 r. Prawo zamówień publicznych (t.j. Dz. U. z 2026 r., poz. 793), zwanej dalej „ustawą Pzp”, przepisów wykonawczych wydanych na jej podstawie oraz Kodeksu Cywilnego. W zakresie nieuregulowanym niniejszą SWZ zastosowanie mają przepisy ustawy Pzp. 2. Zamawiający, zgodnie z art. 139 ustawy Pzp, przewiduje odwróconą kolejność czynności, tj. może",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/865444-2026"
+  },
+  {
+   "title": "Poland – Special clothing and accessories – Dostawa elementów umundurowania leśnika.",
+   "buyer": "Zakład Usługowo-Produkcyjny Lasów Państwowych (ZUP LP w Łodzi)",
+   "country": "Poland",
+   "products": [
+    "sweat"
+   ],
+   "deadline": "2027-01-11",
+   "date": "2026-12-11",
+   "value": null,
+   "currency": "",
+   "text": "Przedmiotem zamówienia jest dostawa elementów umundurowania leśnika na potrzeby jednostek organizacyjnych Lasów Państwowych na terenie RP. Opis przedmiotu zamówienia został zawarty w załączniku nr 2 do SWZ. Ilości asortymentu określono w Załączniku nr 1 (formularz ofertowy). Podane ilości przedmiotu zamówienia stanowią maksymalne ilości przedmiotu zamówienia, jakie może zamówić Zamawiający i służą do porównania i oceny ofert. Warunki realizacji zamówienia zawarto w Załączniku nr 10 do SWZ - proj",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/864246-2026"
+  },
+  {
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – La adquisición, con cargo al ejercicio presupuestario 2027 y 2028, de la uniformidad, material y equipos necesarios para dotar al persona",
+   "buyer": "Jefatura de Asuntos Económicos de la Guardia Civil",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "deadline": "2027-01-11",
+   "date": "2026-12-02",
+   "value": 386000,
+   "currency": "EUR",
+   "text": "La adquisición, con cargo al ejercicio presupuestario 2027 y 2028, de la uniformidad, material y equipos necesarios para dotar al personal especialista del Servicio de desactivación de explosivos y subsuelo en adelante SEDEX NRBQ (TEDAX) y SUBSUELO de la Guardia Civil. LOTE 1: Prendas antiestáticas SEDEX NRBQ (TEDAX). LOTE 2: Uniforme ignífugo Sedex Nrbq (TEDAX). LOTE 3: Cazadora técnica Sedex Nrbq (TEDAX). LOTE 4: Monos Sedex Nrbq (SUBSUELO) LOTE 5: Kit de arrastre Sedex Nrbq (TEDAX)",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/835429-2026"
+  },
+  {
+   "title": "Cyprus – T-shirts and shirts – Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών - ΓΛ 10/2026",
+   "buyer": "Γενικό Λογιστήριο Δημοκρατίας",
+   "country": "Cyprus",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "deadline": "2027-01-11",
+   "date": "2026-11-25",
+   "value": 9,
+   "currency": "EUR",
+   "text": "Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/820171-2026"
+  },
+  {
+   "title": "Poland – Special clothing and accessories – Dostawa elementów umundurowania leśnika.",
+   "buyer": "Zakład Usługowo-Produkcyjny Lasów Państwowych (ZUP LP w Łodzi)",
+   "country": "Poland",
+   "products": [
+    "sweat"
+   ],
+   "deadline": "2027-01-12",
+   "date": "2026-12-30",
+   "value": null,
+   "currency": "",
+   "text": "Przedmiotem zamówienia jest dostawa elementów umundurowania leśnika na potrzeby jednostek organizacyjnych Lasów Państwowych na terenie RP. Opis przedmiotu zamówienia został zawarty w załączniku nr 2 do SWZ. Ilości asortymentu określono w Załączniku nr 1 (formularz ofertowy). Podane ilości przedmiotu zamówienia stanowią maksymalne ilości przedmiotu zamówienia, jakie może zamówić Zamawiający i służą do porównania i oceny ofert. Warunki realizacji zamówienia zawarto w Załączniku nr 10 do SWZ - proj",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/910318-2026"
+  },
+  {
+   "title": "Netherlands – Occupational clothing, special workwear and accessories – SKD Bedrijfskleding 2027",
+   "buyer": "Stichting Koninklijke Defensiemusea",
+   "country": "Netherlands",
+   "products": [
+    "polo"
+   ],
+   "deadline": "2027-01-13",
+   "date": "2026-10-30",
+   "value": 515000,
+   "currency": "EUR",
+   "text": "Aanbesteding voor de levering en het beheer van representatieve bedrijfskleding voor vrijwilligers en optioneel medewerkers met een publieksfunctie. SKD beoogt met deze aanbesteding een betrouwbare, duurzame en gebruiksvriendelijke totaaloplossing te realiseren. De raamovereenkomst heeft een geraamde waarde van ca. EUR 515.000,- uitgaande van de maximale contractduur van zes (6) jaren. Hiernaast heeft de raamovereenkomst een maximale waarde van EUR 600.000,-. Bovenstaande waarden zijn geraamd en",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/753783-2026"
+  },
+  {
+   "title": "Lithuania – Polo shirts – Vasariniai marškinėliai trump. rankovėmis (polo)",
+   "buyer": "Viešojo saugumo tarnyba prie Vidaus reikalų ministerijos",
+   "country": "Lithuania",
+   "products": [
+    "polo"
+   ],
+   "deadline": "2027-01-14",
+   "date": "2026-12-14",
+   "value": null,
+   "currency": "",
+   "text": "Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt. Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt.",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/866572-2026"
+  },
+  {
+   "title": "Norway – Presents and rewards – Profiling, advertising and gift items.",
+   "buyer": "NTNU",
+   "country": "Norway",
+   "products": [
+    "sweat"
+   ],
+   "deadline": "2027-01-15",
+   "date": "2026-11-26",
+   "value": null,
+   "currency": "",
+   "text": "The aim of the procurement is to enter into a framework agreement with one tenderer for the delivery of promotional and gift items with a print and/or logo for NTNU. The products are used for events, distribution to students, collaboration partners, gifts for employees and for representation. The aim of the procurement is to enter into a framework agreement with one tenderer for the delivery of promotional and gift items with a print and/or logo for NTNU. The products are used for events, distri",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/820926-2026"
+  },
+  {
+   "title": "Italy – T-shirts – Fornitura di n. 120.000 magliette di tipo polo certificati come DPI di II categoria conformemente al regolamento UE 2016/425",
+   "buyer": "DIREZIONE CENTRALE PER I BENI, LE RISORSE STRUMENTALI E LO SVILUPPO TECNOLOGICO",
+   "country": "Italy",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "deadline": "2027-01-15",
+   "date": "2026-10-26",
+   "value": 4200000,
+   "currency": "EUR",
+   "text": "Fornitura di n. 120.000 magliette di tipo polo certificati come DPI di II categoria conformemente al regolamento UE 2016/425 PROCEDURA APERTA TELEMATICA PER L’AFFIDAMENTO DELLA FORNITURA DI N. 120.000 MAGLIETTE POLO CERTIFICATI COME DPI DI II CATEGORIA CONFORMEMENTE AL REGOLAMENTO UE 2016/425, DA AGGIUDICARE CON IL CRITERIO DELLA OFFERTA ECONOMICAMENTE PIU’ VANTAGGIOSA AI SENSI DELL’ART. 108, CO. 2 DEL D. LGS. 31 MARZO 2023, N. 36 E S.M.I.",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/739023-2026"
+  },
+  {
+   "title": "Poland – Information and promotion products – Postępowanie o zawarcie umowy ramowej na dostawy materiałów promocyjnych",
+   "buyer": "Bank Gospodarstwa Krajowego",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "deadline": "2027-01-18",
+   "date": "2026-12-21",
+   "value": null,
+   "currency": "",
+   "text": "Przedmiotem zamówienia jest zawarcie umowy ramowej na dostawy upominków, materiałów promocyjnych, reklamowych, informacyjnych i eventowych (dalej również „Produkty”) na zasadach określonych w Umowie Ramowej oraz Zamówieniach Wykonawczych udzielanych na jej podstawie. Opis przedmiotu zamówienia, obejmujący katalog dostaw oraz wymagania dotyczące ich realizacji, określa Załącznik nr 1 do SWZ – Opis Przedmiotu Zamówienia (OPZ). Zasady przeprowadzania i udzielania Zamówień Wykonawczych oraz warunki ",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/887061-2026"
+  },
+  {
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Lieferung von Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2027",
+   "buyer": "Thüringer Ministerium für Justiz, Migration und Verbraucherschutz",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "deadline": "2027-01-18",
+   "date": "2026-11-19",
+   "value": null,
+   "currency": "",
+   "text": "Lieferung von Kleidung einschließlich Schuhwerk sowie weiteren Ausstattungsgegenständen für die in die Thüringer Justizvollzugseinrichtungen aufgenommenen Gefangenen, Arrestierten und Untergebrachten anhand der Leistungsbeschreibung (LB GB 2027) im Haushaltsjahr 2027 Lieferung von Arbeitspullovern gemäß der Leistungsbeschreibung (LB) für die zu liefernde Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2027 (LB GB 2027) in den geforderten Mengen und Größen ",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/805267-2026"
+  },
+  {
+   "title": "Bulgaria – Garments – Изработка и доставка на униформено облекло за служителите на Столичен Инспекторат към Столична община",
+   "buyer": "СТОЛИЧНА ОБЩИНА",
+   "country": "Bulgaria",
+   "products": [
+    "polo"
+   ],
+   "deadline": "2027-01-21",
+   "date": "2026-12-18",
+   "value": 86950,
+   "currency": "EUR",
+   "text": "Доставка на униформено облекло с отличителен знак за служителите на Столичен инспекторат (370 души): 1. Сако есен/зима – прогнозно количество от 370 броя; 2. Сако пролет/лято - прогнозно количество от 370 броя; 3. Тениска с къс ръкав и якичка с копчета- тип поло тишърт (по два броя за служител) - прогнозно количество от 740 броя. Доставка на униформено облекло с отличителен знак за служителите на Столичен инспекторат (370 души): 1. Сако есен/зима – прогнозно количество от 370 броя; 2. Сако проле",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/883722-2026"
+  },
+  {
+   "title": "Cyprus – T-shirts and shirts – Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών - ΓΛ 10/2026",
+   "buyer": "Γενικό Λογιστήριο Δημοκρατίας",
+   "country": "Cyprus",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "deadline": "2027-01-22",
+   "date": "2026-12-22",
+   "value": null,
+   "currency": "",
+   "text": "Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/891055-2026"
+  },
+  {
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – La adquisición, con cargo al ejercicio presupuestario 2027 y 2028, de la uniformidad, material y equipos necesarios para dotar al persona",
+   "buyer": "Jefatura de Asuntos Económicos de la Guardia Civil",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "deadline": "2027-01-25",
+   "date": "2026-12-15",
+   "value": 386000,
+   "currency": "EUR",
+   "text": "La adquisición, con cargo al ejercicio presupuestario 2027 y 2028, de la uniformidad, material y equipos necesarios para dotar al personal especialista del Servicio de desactivación de explosivos y subsuelo en adelante SEDEX NRBQ (TEDAX) y SUBSUELO de la Guardia Civil. LOTE 1: Prendas antiestáticas SEDEX NRBQ (TEDAX). LOTE 2: Uniforme ignífugo Sedex Nrbq (TEDAX). LOTE 3: Cazadora técnica Sedex Nrbq (TEDAX). LOTE 4: Monos Sedex Nrbq (SUBSUELO) LOTE 5: Kit de arrastre Sedex Nrbq (TEDAX)",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/868955-2026"
+  },
+  {
+   "title": "Lithuania – Polo shirts – Vasariniai marškinėliai trump. rankovėmis (polo)",
+   "buyer": "Viešojo saugumo tarnyba prie Vidaus reikalų ministerijos",
+   "country": "Lithuania",
+   "products": [
+    "polo"
+   ],
+   "deadline": "2027-01-28",
+   "date": "2026-12-18",
+   "value": null,
+   "currency": "",
+   "text": "Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt. Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt.",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/883365-2026"
+  },
+  {
+   "title": "Greece – Work gloves – ΠΡΟΜΗΘΕΙΑ ΜΕΣΩΝ ΑΤΟΜΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ",
+   "buyer": "ΔΗΜΟΣ ΑΜΠΕΛΟΚΗΠΩΝ ΜΕΝΕΜΕΝΗΣ",
+   "country": "Greece",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "deadline": "2027-02-01",
+   "date": "2026-12-24",
+   "value": 254762,
+   "currency": "EUR",
+   "text": "ΠΡΟΜΗΘΕΙΑ ΜΕΣΩΝ ΑΤΟΜΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ ΤΜΗΜΑ 1: Γάντια δερματοπάνινα (1.1) ζεύγος ΤΜΗΜΑ 2: Γάντια από PVC (1.2) ζεύγος ΤΜΗΜΑ 3: Γάντια από νιτρίλιο (1.3) ζεύγος ΤΜΗΜΑ 4: Γάντια από ύφασμα & νιτρίλιο (1.4) ζεύγος ΤΜΗΜΑ 5: Γάντια συγκολλητών (1.5) ζεύγος ΤΜΗΜΑ 6: Γάντια μονωτικά (1.6) ζεύγος ΤΜΗΜΑ 7: Γάντια δικυκλιστών (1.7) ζεύγος ΤΜΗΜΑ 8: Κράνος ασφαλείας (2.1) ΤΜΗΜΑ 9: Κράνος δικυκλιστών (2.2) ΤΜΗΜΑ 10: Κράνος με ασπίδιο από ηλεκτρικό τόξο (2.3) ΤΜΗΜΑ 11: Γυαλιά κλειστού τύπου googgles (3.1) ΤΜΗΜΑ",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/900229-2026"
+  },
+  {
+   "title": "Spain – Occupational clothing, special workwear and accessories – Acuerdo marco para el suministro de prendas de vestuario para el personal laboral de la Confederación Hidrográfica del Ebro. Anualidad",
+   "buyer": "Presidencia de la Confederación Hidrográfica del Ebro",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "deadline": "2027-02-01",
+   "date": "2026-12-21",
+   "value": 586665,
+   "currency": "EUR",
+   "text": "Procedimiento acuerdo marco Lote 1 Ropa de vestir, trabajo y complementos Lote 2 Calzado técnico lote 3 Calzado de trabajo Lote 4 prendas técnicas Lote 5 Prendas de punto",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/885217-2026"
+  },
+  {
+   "title": "Croatia – Shirts – Odora i obuća za ovlaštene carinske službenike",
+   "buyer": "Ministarstvo financija, Carinska uprava",
+   "country": "Croatia",
+   "products": [
+    "polo",
+    "sweat"
+   ],
+   "deadline": "2027-02-08",
+   "date": "2026-12-21",
+   "value": 2432250,
+   "currency": "EUR",
+   "text": "Predmet nabave je odora za ovlaštene carinske službenike (majice, hlače ljetne, cipele niske, cipele brodarice, veste, kape vunene, košulje, rukavice, kombinezoni), u skladu s Pravilnikom o odorama i civilnoj odjeći ovlaštenih carinskih službenika Ministarstva financija, Carinske uprave (Narodne novine, broj 111/24 i 14/26) i Propisnicima, Troškovnicima, grupama i pojedinim artiklima unutar grupa te ostalim traženim uvjetima naznačenima u ovoj Dokumentaciji. Detaljan opis predmeta nabave nalazi ",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/885059-2026"
+  },
+  {
+   "title": "Italy – T-shirts – Fornitura di n. 120.000 magliette di tipo polo certificati come DPI di II categoria conformemente al regolamento UE 2016/425",
+   "buyer": "DIREZIONE CENTRALE PER I BENI, LE RISORSE STRUMENTALI E LO SVILUPPO TECNOLOGICO",
+   "country": "Italy",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "deadline": "2027-02-15",
+   "date": "2026-12-23",
+   "value": 4200000,
+   "currency": "EUR",
+   "text": "Fornitura di n. 120.000 magliette di tipo polo certificati come DPI di II categoria conformemente al regolamento UE 2016/425 6663102 - lotto 1",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/898010-2026"
+  },
+  {
+   "title": "Italy – Polo shirts – Fornitura di 400.000 magliette tipo polo",
+   "buyer": "Comando Generale dell'Arma dei Carabinieri - Direzione Approvvigionamenti - Servizio Appalti",
+   "country": "Italy",
+   "products": [
+    "polo"
+   ],
+   "deadline": "2027-02-18",
+   "date": "2026-11-23",
+   "value": 14200000,
+   "currency": "EUR",
+   "text": "Fornitura di complessive 400.000 magliette tipo polo in polipropilene 6930458 - lotto 1 - Fornitura di 400.000 magliette tipo polo",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/813801-2026"
+  },
+  {
+   "title": "Germany – Miscellaneous outerwear – Funktionsunterziehrolli für die Bayerische Polizei und Justiz",
+   "buyer": "Freistaat Bayern, vertreten durch das Logistikzentrum der Bayerischen Polizei (LZBP)",
+   "country": "Germany",
+   "products": [
+    "sweat"
+   ],
+   "deadline": "2027-02-23",
+   "date": "2026-12-14",
+   "value": null,
+   "currency": "",
+   "text": "Die vorliegende Ausschreibung soll zur Vergabe eines Auftrags zur Lieferung von Funktionsunterziehrollis für die Bayerische Polizei und die Bayerische Justiz führen. Bei dem Auftrag handelt es sich um eine Rahmenvereinbarung, die mit einem Wirtschaftsteilnehmer geschlossen wird. Weitere Informationen zum Auftrag sind den Vergabeunterlagen, insbesondere der Leistungsbeschreibung sowie dem Leistungskriterienkatalog des Vergabesystems zu entnehmen. Die vorliegende Ausschreibung soll zur Vergabe ein",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/867744-2026"
+  },
+  {
+   "title": "Slovakia – Garments – Lesnícke oblečenie",
+   "buyer": "LESY Slovenskej republiky, štátny podnik",
+   "country": "Slovakia",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "deadline": "2027-02-26",
+   "date": "2026-12-31",
+   "value": 8856478,
+   "currency": "EUR",
+   "text": "Predmetom zákazky je dodanie tovaru – Lesníckeho oblečenia. Podrobné vymedzenie predmetu zákazky je uvedené v súťažných podkladoch. Verejný obstarávateľ požaduje predložiť vzorky výrobkov. Predmetom zákazky je dodanie tovaru – Lesníckeho oblečenia. Podrobné vymedzenie predmetu zákazky je uvedené v súťažných podkladoch. Verejný obstarávateľ požaduje predložiť vzorky výrobkov.",
+   "certs": [],
+   "source": "EU TED",
+   "url": "https://ted.europa.eu/en/notice/-/detail/910927-2026"
+  }
+ ],
+ "winners": [
+  {
+   "name": "LENOX PROD S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-11-02",
+   "title": "Romania – Military uniforms – Achizitie articole de echipament din compunerea UNIFORMEI DE SERVICIU - 12 luni",
+   "buyer": "Unitatea de Logistică și Achiziții Centralizate a Poliției Penitenciare",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/758358-2026",
+   "wins": 13
+  },
+  {
+   "name": "R & C IMPEX S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-10-14",
+   "title": "Romania – Fire-brigade uniforms – Echipament din componenta uniformelor de pompieri",
+   "buyer": "Scoala de Subofiteri de Pompieri si Protectie Civila \"Pavel Zaganescu\" Boldesti",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/708372-2026",
+   "wins": 13
+  },
+  {
+   "name": "DAFNÉ profi, s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-11-05",
+   "title": "Czechia – T-shirts and shirts – GŘ OL – Dodávky košil a triček s límečkem (VZN)",
+   "buyer": "Vězeňská služba České republiky",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/770557-2026",
+   "wins": 11
+  },
+  {
+   "name": "Attack Promotion s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-11-04",
+   "title": "Slovakia – Information and promotion products – Reklamné predmety s potlačou pre potreby MH SR",
+   "buyer": "Ministerstvo hospodárstva Slovenskej republiky",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/765910-2026",
+   "wins": 9
+  },
+  {
+   "name": "AXEL PROJECT SRL",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-10-14",
+   "title": "Romania – Fire-brigade uniforms – Echipament din componenta uniformelor de pompieri",
+   "buyer": "Scoala de Subofiteri de Pompieri si Protectie Civila \"Pavel Zaganescu\" Boldesti",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/708372-2026",
+   "wins": 9
+  },
+  {
+   "name": "GALKO d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "https://tril-strong.hr/",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 9
+  },
+  {
+   "name": "GALEB d.d.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-09-22",
+   "title": "Croatia – Trousers – Odora i obuća za ovlaštene carinske službenike",
+   "buyer": "Ministarstvo financija, Carinska uprava",
+   "web": "https://www.hemco.hr/hr/",
+   "url": "https://ted.europa.eu/en/notice/-/detail/652852-2026",
+   "wins": 8
+  },
+  {
+   "name": "SPLENDOR tekstil d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-09-22",
+   "title": "Croatia – Trousers – Odora i obuća za ovlaštene carinske službenike",
+   "buyer": "Ministarstvo financija, Carinska uprava",
+   "web": "https://galeb.hr",
+   "url": "https://ted.europa.eu/en/notice/-/detail/652852-2026",
+   "wins": 8
+  },
+  {
+   "name": "HEMCO d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-09-22",
+   "title": "Croatia – Trousers – Odora i obuća za ovlaštene carinske službenike",
+   "buyer": "Ministarstvo financija, Carinska uprava",
+   "web": "https://www.splendor-tekstil.hr",
+   "url": "https://ted.europa.eu/en/notice/-/detail/652852-2026",
+   "wins": 7
+  },
+  {
+   "name": "N.G.M. COMPANY S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-10-14",
+   "title": "Romania – Fire-brigade uniforms – Echipament din componenta uniformelor de pompieri",
+   "buyer": "Scoala de Subofiteri de Pompieri si Protectie Civila \"Pavel Zaganescu\" Boldesti",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/708372-2026",
+   "wins": 7
+  },
+  {
+   "name": "PROFESNÍ UNIFORMY s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-11-05",
+   "title": "Czechia – T-shirts and shirts – GŘ OL – Dodávky košil a triček s límečkem (VZN)",
+   "buyer": "Vězeňská služba České republiky",
+   "web": "https://www.profesniuniformy.cz",
+   "url": "https://ted.europa.eu/en/notice/-/detail/770557-2026",
+   "wins": 6
+  },
+  {
+   "name": "ALTOCOMM d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2025-12-15",
+   "title": "Croatia – Footwear – Odora i obuća za ovlaštene carinske službenike",
+   "buyer": "Ministarstvo financija, Carinska uprava",
+   "web": "https://www.splendor-tekstil.hr",
+   "url": "https://ted.europa.eu/en/notice/-/detail/832078-2025",
+   "wins": 6
+  },
+  {
+   "name": "TRANS-BLAN MOROSAN S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-10-14",
+   "title": "Romania – Fire-brigade uniforms – Echipament din componenta uniformelor de pompieri",
+   "buyer": "Scoala de Subofiteri de Pompieri si Protectie Civila \"Pavel Zaganescu\" Boldesti",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/708372-2026",
+   "wins": 6
+  },
+  {
+   "name": "INZEP CENTRUM, s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-08-21",
+   "title": "Czechia – Occupational clothing, special workwear and accessories – Dynamický nákupní systém pro ochranné pracovní oděvy a pomůcky",
+   "buyer": "Technologie hlavního města Prahy, a.s.",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/578434-2026",
+   "wins": 5
+  },
+  {
+   "name": "LASER ART S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-11-02",
+   "title": "Romania – Military uniforms – Achizitie articole de echipament din compunerea UNIFORMEI DE SERVICIU - 12 luni",
+   "buyer": "Unitatea de Logistică și Achiziții Centralizate a Poliției Penitenciare",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/758358-2026",
+   "wins": 5
+  },
+  {
+   "name": "MENTOR S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-03-25",
+   "title": "Romania – Special clothing – Acord cadru echipament special si de protectie",
+   "buyer": "Unitatea Militara 0465 Bucuresti",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/204166-2026",
+   "wins": 5
+  },
+  {
+   "name": "MONICA DESIGN IMPEX S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-10-14",
+   "title": "Romania – Fire-brigade uniforms – Echipament din componenta uniformelor de pompieri",
+   "buyer": "Scoala de Subofiteri de Pompieri si Protectie Civila \"Pavel Zaganescu\" Boldesti",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/708372-2026",
+   "wins": 5
+  },
+  {
+   "name": "ČATEKS d.d.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-09-22",
+   "title": "Croatia – Trousers – Odora i obuća za ovlaštene carinske službenike",
+   "buyer": "Ministarstvo financija, Carinska uprava",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/652852-2026",
+   "wins": 5
+  },
+  {
+   "name": "REMPO, s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-11-23",
+   "title": "Slovakia – Occupational clothing – Pracovné a ochranné odevy",
+   "buyer": "Železnice Slovenskej republiky",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/812439-2026",
+   "wins": 4
+  },
+  {
+   "name": "Arlen S.A.",
+   "country": "Poland",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-08-21",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/579879-2026",
+   "wins": 4
+  },
+  {
+   "name": "Bartolini s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-02-02",
+   "title": "Czechia – Clothing, footwear, luggage articles and accessories – Výstroj pro strážníky Městské policie Hradec Králové",
+   "buyer": "Statutární město Hradec Králové",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/72208-2026",
+   "wins": 4
+  },
+  {
+   "name": "TEXTIL DISTRIBUIDORA S.A.",
+   "country": "Spain",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-09-21",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Suministro de prendas de uniformidad de servicio para el personal de la Agrupación de Tráfico de la Guardia Civil (7 ",
+   "buyer": "Dirección General de Tráfico",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/649495-2026",
+   "wins": 4
+  },
+  {
+   "name": "Towarzystwo Akcyjne Telimena S.A.",
+   "country": "Poland",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-06-16",
+   "title": "Poland – Clothing, footwear, luggage articles and accessories – Dostawa odzieży służbowej",
+   "buyer": "Miejskie Przedsiębiorstwo Komunikacyjne – Łódź Spółka z ograniczoną odpowiedzialnością",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/411725-2026",
+   "wins": 4
+  },
+  {
+   "name": "ZOL TAGART Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-12-08",
+   "title": "Poland – Special clothing and accessories – Dostawa wybranych elementów asortymentu umundurowania – koszule, bluzy oraz spodnie o charakterze softshell, koszulki oraz podkoszulki.",
+   "buyer": "Zakład Usługowo-Produkcyjny Lasów Państwowych (ZUP LP w Łodzi)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/851019-2026",
+   "wins": 4
+  },
+  {
+   "name": "CONFECCIONES OROEL SA",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-03-17",
+   "title": "Spain – Occupational clothing – Suministro de tracto sucesivo en función de las necesidades y precios unitarios de ropa de trabajo para brigadistas.",
+   "buyer": "Presidencia del Consorcio para el Servicio de Prevención y Extinción de Incendios y de Salvamento de la Provincia de Val",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/184891-2026",
+   "wins": 4
+  },
+  {
+   "name": "KROKO PROIZVODNJA I RAZVOJ d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-09-22",
+   "title": "Croatia – Trousers – Odora i obuća za ovlaštene carinske službenike",
+   "buyer": "Ministarstvo financija, Carinska uprava",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/652852-2026",
+   "wins": 4
+  },
+  {
+   "name": "OTO ČR s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-10-26",
+   "title": "Czechia – Miscellaneous outerwear – Dodávky stejnokrojů II",
+   "buyer": "Dopravní podnik hl. m. Prahy, akciová společnost",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737713-2026",
+   "wins": 4
+  },
+  {
+   "name": "S.C. Europrotect Safety SRL S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-11-02",
+   "title": "Romania – Military uniforms – Achizitie articole de echipament din compunerea UNIFORMEI DE SERVICIU - 12 luni",
+   "buyer": "Unitatea de Logistică și Achiziții Centralizate a Poliției Penitenciare",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/758358-2026",
+   "wins": 4
+  },
+  {
+   "name": "SINTEX, a.s.",
+   "country": "Czechia",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-10-27",
+   "title": "Czechia – Polo shirts – Rámcová dohoda na dodávky polokošilí 15 PČR 2021",
+   "buyer": "Ministerstvo vnitra",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/745047-2026",
+   "wins": 4
+  },
+  {
+   "name": "ITURRI, SA",
+   "country": "Spain",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-10-29",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Suministro sucesivo por precios unitarios, mediante acuerdo marco con un único empresario, de la ropa de trabajo d",
+   "buyer": "Consellería del Medio Rural",
+   "web": "http://www.xunta.gal/medio-rural/perfil-do-contratante",
+   "url": "https://ted.europa.eu/en/notice/-/detail/751668-2026",
+   "wins": 3
+  },
+  {
+   "name": "ALBAZUL SERVICIOS INTEGRALES SA",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-11-13",
+   "title": "Spain – Synthetic woven fabrics – Suministro de tejidos para la confección de diferentes productos de ropa plana como colchas, fundas de almohada y colchones, mantas, protectores d",
+   "buyer": "Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P.",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/792054-2026",
+   "wins": 3
+  },
+  {
+   "name": "BOROVO d.d.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 3
+  },
+  {
+   "name": "DIVERS CONSULTING GRUP S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-11",
+   "title": "Romania – Military uniforms – Acord-cadru de produse articole de echipament (oras)",
+   "buyer": "Ministerul Apararii - Institutul Medico-Militar- U.M. 02122",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/99723-2026",
+   "wins": 3
+  },
+  {
+   "name": "EL CORTE INGLES, S.A.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-05",
+   "title": "Spain – Combat uniforms – Acuerdo Marco de adquisición de prendas de uniformidad, coordinación, almacenamiento, preparación, distribución y logística inversa de las peticiones de l",
+   "buyer": "Junta de Contratación del Ejército de Tierra",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/734188-2025",
+   "wins": 3
+  },
+  {
+   "name": "Europrotect Safety SRL",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-11",
+   "title": "Romania – Combat uniforms – Acord-cadru de produse articole de echipament (combat)",
+   "buyer": "MINISTERUL APARARII - U.M 02460",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/96785-2026",
+   "wins": 3
+  },
+  {
+   "name": "Fabrica Española de Confecciones S.A",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-23",
+   "title": "Spain – Protective gear – Suministro de prendas de uniformidad de motorista para el personal de la Agrupación de Tráfico de la Guardia Civil (3 Lotes)",
+   "buyer": "Dirección General de Tráfico",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/124172-2026",
+   "wins": 3
+  },
+  {
+   "name": "Inkop d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 3
+  },
+  {
+   "name": "International Consultants and Business Company",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-11-02",
+   "title": "Romania – Military uniforms – Achizitie articole de echipament din compunerea UNIFORMEI DE SERVICIU - 12 luni",
+   "buyer": "Unitatea de Logistică și Achiziții Centralizate a Poliției Penitenciare",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/758358-2026",
+   "wins": 3
+  },
+  {
+   "name": "JELEN PROFESSIONAL d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 3
+  },
+  {
+   "name": "Jadran-čarape trgovina d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 3
+  },
+  {
+   "name": "KAP-KO d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 3
+  },
+  {
+   "name": "KONFEKS d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 3
+  },
+  {
+   "name": "KROJOSTIL d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 3
+  },
+  {
+   "name": "LASLOVO KONFEKCIJA d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 3
+  },
+  {
+   "name": "MATEI CONF GRUP S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-11",
+   "title": "Romania – Military uniforms – Acord-cadru de produse articole de echipament (oras)",
+   "buyer": "Ministerul Apararii - Institutul Medico-Militar- U.M. 02122",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/99723-2026",
+   "wins": 3
+  },
+  {
+   "name": "ODJEĆA d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 3
+  },
+  {
+   "name": "S.C. NERAMO DISTRIBUTION S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-03-25",
+   "title": "Romania – Special clothing – Acord cadru echipament special si de protectie",
+   "buyer": "Unitatea Militara 0465 Bucuresti",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/204166-2026",
+   "wins": 3
+  },
+  {
+   "name": "TERRA SPORT S.R.L.",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-10",
+   "title": "Romania – T-shirts – Imbracaminte sportiva, articole de voiaj si accesorii pentru loturile de rugby ale Federatiei Române de Rugby",
+   "buyer": "FEDERATIA ROMANA DE RUGBY",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/741890-2025",
+   "wins": 3
+  },
+  {
+   "name": "VAVI s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-07-22",
+   "title": "Czechia – T-shirts – „Rámcová dohoda na dodávku černých triček CS se znakem“",
+   "buyer": "Generální ředitelství cel",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/506033-2026",
+   "wins": 3
+  },
+  {
+   "name": "Biznis inn print, s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-07-14",
+   "title": "Slovakia – Clothing, footwear, luggage articles and accessories – Odevy, obuv a doplnky",
+   "buyer": "Hlavné mesto Slovenskej republiky Bratislava",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/485558-2026",
+   "wins": 2
+  },
+  {
+   "name": "HALBOUT S.A",
+   "country": "France",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-02-03",
+   "title": "France – Garments – FOURNITURE D'HABILLEMENT ET D'ACCESSOIRES POUR LE PERSONNEL DE LA VILLE DE LEVALLOIS",
+   "buyer": "Ville de Levallois",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/78366-2026",
+   "wins": 2
+  },
+  {
+   "name": "Qflow Promotions - Eflow Marketing Ltd.",
+   "country": "Ireland",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-06-10",
+   "title": "Ireland – Information and promotion products – KCETB invite submissions to this Invitation to Tender for the supply and delivery of branded Promotional Merchandise",
+   "buyer": "Kilkenny and Carlow ETB",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/398660-2026",
+   "wins": 2
+  },
+  {
+   "name": "ROOSENDAAL TRADING LTD",
+   "country": "Malta",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-06-12",
+   "title": "Malta – Trousers – CT2289/2025 FRAMEWORK CONTRACT FOR THE SUPPLY AND DELIVERY OF VARIOUS TYPES OF UNIFORM WITH A REDUCED ENVIRONMENT IMPACT FOR WASTESERV MALTA LTD IN FIVE (5) LOTS",
+   "buyer": "Department of Contracts",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/404684-2026",
+   "wins": 2
+  },
+  {
+   "name": "ALSICO IBERIA, SL",
+   "country": "Spain",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-09-28",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Suministro sucesivo por precios unitarios, mediante acuerdo marco con un único empresario, de la ropa de trabajo d",
+   "buyer": "Consellería del Medio Rural",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/664081-2026",
+   "wins": 2
+  },
+  {
+   "name": "BANNER-SERVIS s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-02-02",
+   "title": "Czechia – Clothing, footwear, luggage articles and accessories – Výstroj pro strážníky Městské policie Hradec Králové",
+   "buyer": "Statutární město Hradec Králové",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/72208-2026",
+   "wins": 2
+  },
+  {
+   "name": "CLIMB WEAR, SL",
+   "country": "Spain",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-09-28",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Suministro sucesivo por precios unitarios, mediante acuerdo marco con un único empresario, de la ropa de trabajo d",
+   "buyer": "Consellería del Medio Rural",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/664081-2026",
+   "wins": 2
+  },
+  {
+   "name": "NATALIA AD",
+   "country": "Germany",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2025-09-03",
+   "title": "Germany – T-shirts – Funktionsshirts, Sportbekleidung, Rahmenvereinbarungen",
+   "buyer": "Bw Bekleidungsmanagement GmbH",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/573678-2025",
+   "wins": 2
+  },
+  {
+   "name": "SAN MARKO Sp. z o. o.",
+   "country": "Poland",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-04-09",
+   "title": "Poland – Shirts – Dostawa przedmiotów umundurowania i wyekwipowania (koszule, koszulobluzy, pasy, paski, dresy sportowe, swetry, szaliki i wyekwipowanie Szwadronu Kawalerii WP) dla",
+   "buyer": "Jednostka Wojskowa Nr 6021",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/243299-2026",
+   "wins": 2
+  },
+  {
+   "name": "TELIMENA Corp. sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2025-12-01",
+   "title": "Poland – Occupational clothing – Dostawa umundurowania dla motorniczych (4 części)",
+   "buyer": "Tramwaje Warszawskie sp. z o.o.",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/796550-2025",
+   "wins": 2
+  },
+  {
+   "name": "TEXTIL SANTANDERINA, S.A.",
+   "country": "Spain",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-09-29",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Suministro de prendas de uniformidad de servicio para el personal de la Agrupación de Tráfico de la Guardia Civil (7 ",
+   "buyer": "Dirección General de Tráfico",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/668519-2026",
+   "wins": 2
+  },
+  {
+   "name": "UAB Teksnija",
+   "country": "Lithuania",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-12-23",
+   "title": "Lithuania – Polo shirts – Policijos tarnybinės uniformos marškinėliai trumpomis rankovėmis",
+   "buyer": "Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos",
+   "web": "www.teksnija.lt",
+   "url": "https://ted.europa.eu/en/notice/-/detail/896707-2026",
+   "wins": 2
+  },
+  {
+   "name": "CZM Intermag Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-08-21",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/579879-2026",
+   "wins": 2
+  },
+  {
+   "name": "Comazo GmbH Co.KG",
+   "country": "Germany",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-08-07",
+   "title": "Germany – T-shirts – T-Shirts, kurzarm und langarm (flammhemmend)",
+   "buyer": "Zentraldienst der Polizei des Landes Brandenburg",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/549410-2026",
+   "wins": 2
+  },
+  {
+   "name": "DEXIBÉRICA SOLUCIONES INDUSTRIALES, S.A.U.",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-06-17",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Suministro, por el sistema de lotes, de EQUIPOS DE PROTECCIÓN INDIVIDUAL, para el personal de Ayuntamiento de Gijó",
+   "buyer": "Alcaldía del Ayuntamiento de Gijón",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/414953-2026",
+   "wins": 2
+  },
+  {
+   "name": "DORCAS PUBLICIDAD SL",
+   "country": "GRD",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-07-23",
+   "title": "Spain – T-shirts – Suministro material de promoción, publicidad y protocolo para las distintas concejalías del Ayuntamiento, ejecutado en 3 lotes.",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Armilla",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/480591-2025",
+   "wins": 2
+  },
+  {
+   "name": "FREEDOM S.RL.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 2
+  },
+  {
+   "name": "HAKO Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-08-21",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/579879-2026",
+   "wins": 2
+  },
+  {
+   "name": "HOLOUBEK PARTNER s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-10-22",
+   "title": "Czechia – Occupational clothing, special workwear and accessories – Dynamický nákupní systém pro ochranné pracovní oděvy a pomůcky",
+   "buyer": "Technologie hlavního města Prahy, a.s.",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/732400-2026",
+   "wins": 2
+  },
+  {
+   "name": "Invictus Force&Safe SA",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-11",
+   "title": "Romania – Military uniforms – Acord-cadru de produse articole de echipament (oras)",
+   "buyer": "Ministerul Apararii - Institutul Medico-Militar- U.M. 02122",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/99723-2026",
+   "wins": 2
+  },
+  {
+   "name": "Jamel fashion s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-26",
+   "title": "Czechia – T-shirts – GŘ OL – dodávky triček a mikin",
+   "buyer": "Vězeňská služba České republiky",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/53452-2026",
+   "wins": 2
+  },
+  {
+   "name": "MAX-EL Sp. z o. o",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-27",
+   "title": "Poland – Town footwear with rubber or plastic uppers – DOSTAWA OBUWIA MEDYCZNEGO, ODZIEŻY CHIRURGICZNEJ OPERACYJNEJ WIELORAZOWEGO UŻYTKU, ODZIEŻY DLA RATOWNIKÓW MEDYCZNYCH I KIEROW",
+   "buyer": "4. Wojskowy Szpital Kliniczny z Polikliniką Samodzielny Publiczny Zakład Opieki Zdrowotnej we Wrocławiu",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/57549-2026",
+   "wins": 2
+  },
+  {
+   "name": "PROYMA, S.L.",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-06-17",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Suministro, por el sistema de lotes, de EQUIPOS DE PROTECCIÓN INDIVIDUAL, para el personal de Ayuntamiento de Gijó",
+   "buyer": "Alcaldía del Ayuntamiento de Gijón",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/414953-2026",
+   "wins": 2
+  },
+  {
+   "name": "Promotrade Reklám és Kereskedelmi Kft.",
+   "country": "Hungary",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-05-04",
+   "title": "Hungary – Mineral water – Közfoglalkoztatotti munkaruha beszerzése 2025-28",
+   "buyer": "Országos Vízügyi Főigazgatóság",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/302174-2026",
+   "wins": 2
+  },
+  {
+   "name": "ROST-ŠPORT d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-11-24",
+   "title": "Croatia – Tracksuits – Odjeća i obuća za Prihvatni centar za strance",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "https://www.rost-sport.hr/",
+   "url": "https://ted.europa.eu/en/notice/-/detail/815405-2026",
+   "wins": 2
+  },
+  {
+   "name": "SPECIAL PRO FORCE 1 s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-10-12",
+   "title": "Czechia – Occupational clothing, special workwear and accessories – Rámcová dohoda na dodávky ochranných oděvů a pracovních prostředků (OOPP) pro administrativně technické zaměstna",
+   "buyer": "Generální ředitelství cel",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/701117-2026",
+   "wins": 2
+  },
+  {
+   "name": "Torfal Lda.",
+   "country": "Portugal",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-03-17",
+   "title": "Spain – Occupational clothing – Suministro de tracto sucesivo en función de las necesidades y precios unitarios de ropa de trabajo para brigadistas.",
+   "buyer": "Presidencia del Consorcio para el Servicio de Prevención y Extinción de Incendios y de Salvamento de la Provincia de Val",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/184891-2026",
+   "wins": 2
+  },
+  {
+   "name": "Uab Audimas supply",
+   "country": "Lithuania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-05-06",
+   "title": "Lithuania – Trousers – Aplinkos apsaugos valstybės kontrolės pareigūnų uniformų dalys",
+   "buyer": "Aplinkos apsaugos departamentas prie Aplinkos ministerijos",
+   "web": "https://audimas.supply/",
+   "url": "https://ted.europa.eu/en/notice/-/detail/310570-2026",
+   "wins": 2
+  },
+  {
+   "name": "Anatex, s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-02-16",
+   "title": "Slovakia – Information and promotion products – Nákup reklamných predmetov s potlačou",
+   "buyer": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/108233-2026",
+   "wins": 1
+  },
+  {
+   "name": "Bright Promotions Ltd",
+   "country": "Ireland",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-06-10",
+   "title": "Ireland – Information and promotion products – KCETB invite submissions to this Invitation to Tender for the supply and delivery of branded Promotional Merchandise",
+   "buyer": "Kilkenny and Carlow ETB",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/398660-2026",
+   "wins": 1
+  },
+  {
+   "name": "EURL DI BARTOLOMEO BLANC",
+   "country": "France",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-04-27",
+   "title": "France – Garments – Habillement des sapeurs-pompiers du SDIS du Cher et de ses services techniques",
+   "buyer": "SDIS du Cher",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/286449-2026",
+   "wins": 1
+  },
+  {
+   "name": "JD Trading Ltd",
+   "country": "Malta",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-06-12",
+   "title": "Malta – Trousers – CT2289/2025 FRAMEWORK CONTRACT FOR THE SUPPLY AND DELIVERY OF VARIOUS TYPES OF UNIFORM WITH A REDUCED ENVIRONMENT IMPACT FOR WASTESERV MALTA LTD IN FIVE (5) LOTS",
+   "buyer": "Department of Contracts",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/404684-2026",
+   "wins": 1
+  },
+  {
+   "name": "Kilkenny Modern Printers Ltd.",
+   "country": "Ireland",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2025-08-29",
+   "title": "Ireland – Information and promotion products – RTÉ Promotional Goods and Branding Services Multi Party Framework Tender",
+   "buyer": "Raidió Teilifís Éireann ( RTÉ )",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/564338-2025",
+   "wins": 1
+  },
+  {
+   "name": "Leading Edge Marketing and Promotions Ltd",
+   "country": "Ireland",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2025-08-29",
+   "title": "Ireland – Information and promotion products – RTÉ Promotional Goods and Branding Services Multi Party Framework Tender",
+   "buyer": "Raidió Teilifís Éireann ( RTÉ )",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/564338-2025",
+   "wins": 1
+  },
+  {
+   "name": "PBT PRINT, s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-07-14",
+   "title": "Slovakia – Clothing, footwear, luggage articles and accessories – Odevy, obuv a doplnky",
+   "buyer": "Hlavné mesto Slovenskej republiky Bratislava",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/485558-2026",
+   "wins": 1
+  },
+  {
+   "name": "SABRINA MODELLE, s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-10-28",
+   "title": "Slovakia – Clothing, footwear, luggage articles and accessories – Odevy, obuv a doplnky",
+   "buyer": "Hlavné mesto Slovenskej republiky Bratislava",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/745855-2026",
+   "wins": 1
+  },
+  {
+   "name": "SAS KERMASPORT",
+   "country": "France",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-04-27",
+   "title": "France – Garments – Habillement des sapeurs-pompiers du SDIS du Cher et de ses services techniques",
+   "buyer": "SDIS du Cher",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/286449-2026",
+   "wins": 1
+  },
+  {
+   "name": "Sooner than Later Solutions Limited",
+   "country": "Ireland",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2025-08-29",
+   "title": "Ireland – Information and promotion products – RTÉ Promotional Goods and Branding Services Multi Party Framework Tender",
+   "buyer": "Raidió Teilifís Éireann ( RTÉ )",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/564338-2025",
+   "wins": 1
+  },
+  {
+   "name": "Webo Druck GmbH",
+   "country": "Germany",
+   "products": [
+    "polo",
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2025-09-19",
+   "title": "Germany – Outerwear – 2025-0361 Rahmenvereinbarung über die Lieferung von T-Shirts, Sweatshirts und Polohemden mit Bestickung",
+   "buyer": "Einkauf der Stadt Duisburg (10-31)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/613251-2025",
+   "wins": 1
+  },
+  {
+   "name": "A la Carte Uniforms OÜ",
+   "country": "Estonia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2025-10-28",
+   "title": "Estonia – Polo shirts – Välivormi polo- ja T-särkide ostmine",
+   "buyer": "Päästeamet",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/710620-2025",
+   "wins": 1
+  },
+  {
+   "name": "Agrupacion Europea de Industrias de Transformacion S.L.",
+   "country": "Spain",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-09-29",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Suministro de prendas de uniformidad de servicio para el personal de la Agrupación de Tráfico de la Guardia Civil (7 ",
+   "buyer": "Dirección General de Tráfico",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/669117-2026",
+   "wins": 1
+  },
+  {
+   "name": "Berufsmoden Andreas Splitthof e.K.",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-02-26",
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Lieferung von Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2026",
+   "buyer": "Thüringer Ministerium für Justiz, Migration und Verbraucherschutz",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/134839-2026",
+   "wins": 1
+  },
+  {
+   "name": "Bewernick GmbH Textilfabrik",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-02-26",
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Lieferung von Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2026",
+   "buyer": "Thüringer Ministerium für Justiz, Migration und Verbraucherschutz",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/134839-2026",
+   "wins": 1
+  },
+  {
+   "name": "Bierbaum-Proenen GmbH & Co. KG",
+   "country": "Germany",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2025-08-27",
+   "title": "Germany – T-shirts and shirts – 2-Jahres-Rahmenvertrag (+Verlängerungsoption) über die Lieferung von Poloshirts und T-Shirts für die Wachdienst- und Einsatzkleidung Brandschutz/TH/",
+   "buyer": "Amt für Recht, Vergabe und Versicherungen",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/560072-2025",
+   "wins": 1
+  },
+  {
+   "name": "Brändl Textil GmbH",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-02-26",
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Lieferung von Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2026",
+   "buyer": "Thüringer Ministerium für Justiz, Migration und Verbraucherschutz",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/134839-2026",
+   "wins": 1
+  },
+  {
+   "name": "Clinotest GmbH",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-02-26",
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Lieferung von Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2026",
+   "buyer": "Thüringer Ministerium für Justiz, Migration und Verbraucherschutz",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/134839-2026",
+   "wins": 1
+  },
+  {
+   "name": "EGER CZ, s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2025-07-22",
+   "title": "Czechia – Clothing, footwear, luggage articles and accessories – „Výstroj pro Městskou policii Plzeň 2025-2028“",
+   "buyer": "Statutární město Plzeň - Městská policie Plzeň",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/478668-2025",
+   "wins": 1
+  },
+  {
+   "name": "FairTex Group GmbH",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-12-17",
+   "title": "Germany – T-shirts – Shirts aller Art",
+   "buyer": "Berliner Feuerwehr",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/875447-2026",
+   "wins": 1
+  },
+  {
+   "name": "Fintex, s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2025-09-12",
+   "title": "Slovakia – T-shirts and shirts – Tričká a polokošele pre príslušníkov Policajného zboru, pre príslušníkov Hasičského a záchranného zboru a pre štátnych zamestnancov – lesníkov",
+   "buyer": "Ministerstvo vnútra Slovenskej republiky",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/598332-2025",
+   "wins": 1
+  },
+  {
+   "name": "Geiger Werbemittel GmbH",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-02-26",
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Lieferung von Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2026",
+   "buyer": "Thüringer Ministerium für Justiz, Migration und Verbraucherschutz",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/134839-2026",
+   "wins": 1
+  },
+  {
+   "name": "Geilenkothen Fabrik für Schutzkleidung GmbH",
+   "country": "Germany",
+   "products": [
+    "polo",
+    "sweat"
+   ],
+   "date": "2026-09-02",
+   "title": "Germany – Protective gear – Beschaffung und Lieferung der persönlichen Schutzausrüstung (PSA) im Bereich des Rettungsdienstes für die Feuer- und Rettungswache Wesel für vier Jahre",
+   "buyer": "Stadt Wesel",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/605411-2026",
+   "wins": 1
+  },
+  {
+   "name": "Handels- und Dienstleistungsgesellschaft des Bayerischen Roten Kreuzes mbH",
+   "country": "Germany",
+   "products": [
+    "polo",
+    "sweat"
+   ],
+   "date": "2026-09-02",
+   "title": "Germany – Protective gear – Beschaffung und Lieferung der persönlichen Schutzausrüstung (PSA) im Bereich des Rettungsdienstes für die Feuer- und Rettungswache Wesel für vier Jahre",
+   "buyer": "Stadt Wesel",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/605411-2026",
+   "wins": 1
+  },
+  {
+   "name": "LASTING SPORT s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2025-07-22",
+   "title": "Czechia – Clothing, footwear, luggage articles and accessories – „Výstroj pro Městskou policii Plzeň 2025-2028“",
+   "buyer": "Statutární město Plzeň - Městská policie Plzeň",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/478668-2025",
+   "wins": 1
+  },
+  {
+   "name": "Lißner & Vogel Textilfabrikation und Handel GmbH",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-02-26",
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Lieferung von Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2026",
+   "buyer": "Thüringer Ministerium für Justiz, Migration und Verbraucherschutz",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/134839-2026",
+   "wins": 1
+  },
+  {
+   "name": "Narzędzia dla Leśnictwa Grube Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-12-08",
+   "title": "Poland – Special clothing and accessories – Dostawa wybranych elementów asortymentu umundurowania – koszule, bluzy oraz spodnie o charakterze softshell, koszulki oraz podkoszulki.",
+   "buyer": "Zakład Usługowo-Produkcyjny Lasów Państwowych (ZUP LP w Łodzi)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/851019-2026",
+   "wins": 1
+  },
+  {
+   "name": "Niemöller & Abel GmbH & Co. KG",
+   "country": "Germany",
+   "products": [
+    "polo",
+    "sweat"
+   ],
+   "date": "2026-09-02",
+   "title": "Germany – Protective gear – Beschaffung und Lieferung der persönlichen Schutzausrüstung (PSA) im Bereich des Rettungsdienstes für die Feuer- und Rettungswache Wesel für vier Jahre",
+   "buyer": "Stadt Wesel",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/605411-2026",
+   "wins": 1
+  },
+  {
+   "name": "ONEX TECHNOLOGY SYSTEMS & BUSINESS SOLUTIONS S.A.",
+   "country": "Greece",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-06-18",
+   "title": "Greece – Combat uniforms – Προμήθεια ατομικών εφοδίων και λοιπών ειδών για την κάλυψη των αναγκών -160- Συνοριακών Φυλάκων Ορισμένου Χρόνου στις Διευθύνσεις Αστυνομίας Ροδόπης και ",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΡΟΣΤΑΣΙΑΣ ΤΟΥ ΠΟΛΙΤΗ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ ΚΑΙ ΕΠΙΤΕΛΙΚΟΥ ΣΧΕΔΙΑΣΜΟΥ/ ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ /",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/417581-2026",
+   "wins": 1
+  },
+  {
+   "name": "PCH Technischer Handel GmbH",
+   "country": "Germany",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-09-03",
+   "title": "Germany – Protective gear – Rahmenvereinbarung über die Frei-Haus-Lieferung verschiedener Berufsbekleidung an die Standorte der Wismut GmbH (5 Lose)",
+   "buyer": "Wismut GmbH",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/608045-2026",
+   "wins": 1
+  },
+  {
+   "name": "Profesional CZ s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2025-07-22",
+   "title": "Czechia – Clothing, footwear, luggage articles and accessories – „Výstroj pro Městskou policii Plzeň 2025-2028“",
+   "buyer": "Statutární město Plzeň - Městská policie Plzeň",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/478668-2025",
+   "wins": 1
+  },
+  {
+   "name": "SAGRES, S.L.",
+   "country": "Spain",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2026-06-25",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Suministro de prendas de uniformidad de servicio para el personal de la Agrupación de Tráfico de la Guardia Civil (7 ",
+   "buyer": "Dirección General de Tráfico",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/435173-2026",
+   "wins": 1
+  },
+  {
+   "name": "Schuh-Höhn GmbH",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-02-26",
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Lieferung von Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2026",
+   "buyer": "Thüringer Ministerium für Justiz, Migration und Verbraucherschutz",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/134839-2026",
+   "wins": 1
+  },
+  {
+   "name": "Swedol AB",
+   "country": "Sweden",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2025-10-03",
+   "title": "Sweden – Occupational clothing, special workwear and accessories – Arbetskläder",
+   "buyer": "Nordvästra Skånes Vatten och Avlopp AB",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/650142-2025",
+   "wins": 1
+  },
+  {
+   "name": "UVEX ARBEITSSCHUTZ GmbH",
+   "country": "Germany",
+   "products": [
+    "sweat",
+    "tshirt"
+   ],
+   "date": "2026-12-17",
+   "title": "Germany – T-shirts – Shirts aller Art",
+   "buyer": "Berliner Feuerwehr",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/875447-2026",
+   "wins": 1
+  },
+  {
+   "name": "VOCHOC TRADE, s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo",
+    "tshirt"
+   ],
+   "date": "2025-07-22",
+   "title": "Czechia – Clothing, footwear, luggage articles and accessories – „Výstroj pro Městskou policii Plzeň 2025-2028“",
+   "buyer": "Statutární město Plzeň - Městská policie Plzeň",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/478668-2025",
+   "wins": 1
+  },
+  {
+   "name": "3line.pl Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-29",
+   "title": "Poland – Information and promotion products – Wykonanie i dostawa materiałów promocyjnych (gadżetów) oraz dostawa nagród na potrzeby realizacji konkursów organizowanych w ramach „M",
+   "buyer": "Województwo Małopolskie",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/635244-2025",
+   "wins": 1
+  },
+  {
+   "name": "ABILIS LOGISTIQUE SAS",
+   "country": "",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-12-23",
+   "title": "France – Firefighting equipment – ACQUISITION D'EFFETS VESTIMENTAIRES ET D'ARTICLES ASSOCIES",
+   "buyer": "SDIS (17)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859586-2025",
+   "wins": 1
+  },
+  {
+   "name": "ADIEMED PREVENTION IN DIAGNOSTICS, SL",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-10-16",
+   "title": "Spain – Caps – Suministro de medios materiales con destino a las Entidades Locales de Castilla-La Mancha con agrupación de voluntarios de Protección Civil, beneficiarios de la conv",
+   "buyer": "Secretaría General de la Consejería de Hacienda, Administraciones Públicas y Transformación Digital de la Junta de Comun",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/682538-2025",
+   "wins": 1
+  },
+  {
+   "name": "ANATÓMICOS MADRID, S.L.",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-05-15",
+   "title": "Spain – Outerwear – Suministro de vestuario laboral y complementos, por el sistema de lotes, para el personal del Ayuntamiento de Gijón/Xixón, sus Organismos Autónomos (FMCEYUP, FM",
+   "buyer": "Alcaldía del Ayuntamiento de Gijón",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/334357-2026",
+   "wins": 1
+  },
+  {
+   "name": "AXATON S.L.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-16",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Acuerdo Marco para el suministro de vestuario del personal del Servicio Provincial de Extinción de Incendios y las Ag",
+   "buyer": "Presidencia de la Diputación Provincial de Zaragoza",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/32754-2026",
+   "wins": 1
+  },
+  {
+   "name": "Ahlsell Norge AS (hovedenhet)",
+   "country": "Norway",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-09-03",
+   "title": "Norway – Occupational clothing, special workwear and accessories – Framework agreement for protective clothes and work clothes.",
+   "buyer": "NGIR IKS",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/609327-2026",
+   "wins": 1
+  },
+  {
+   "name": "Antonio Spadaccini S.r.l.s.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-22",
+   "title": "Italy – Clothing, footwear, luggage articles and accessories – Fornitura di materiale vario di vestiario per le esigenze del corpo di Polizia penitenziaria",
+   "buyer": "Ministero della giustizia Dipartimento dell’amministrazione penitenziaria Direzione Generale per la gestione dei beni, d",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/617351-2025",
+   "wins": 1
+  },
+  {
+   "name": "Azzcon Group i Sverige AB",
+   "country": "Sweden",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-12-10",
+   "title": "Sweden – Printed matter and related products – Profilprodukter, profilkläder och giveaways",
+   "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859280-2026",
+   "wins": 1
+  },
+  {
+   "name": "BOTIQUINSANS, S.L.U.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-03",
+   "title": "Spain – Protective gear – La contratación del suministro de equipos de protección individual y equipos complementarios para el personal que participa en el operativo de extinción d",
+   "buyer": "Consejería de Medio Ambiente, Vivienda y Ordenación del Territorio de la Junta de Castilla y León",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/76251-2026",
+   "wins": 1
+  },
+  {
+   "name": "Biegosfera Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-10",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/589571-2025",
+   "wins": 1
+  },
+  {
+   "name": "CALCETINES MINGO SLU",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-10-10",
+   "title": "Spain – Combat uniforms – Acuerdo Marco de adquisición de prendas de uniformidad, coordinación, almacenamiento, preparación, distribución y logística inversa de las peticiones de l",
+   "buyer": "Junta de Contratación del Ejército de Tierra",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/664756-2025",
+   "wins": 1
+  },
+  {
+   "name": "CALZADOS BOREAL SL",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-16",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Acuerdo Marco para el suministro de vestuario del personal del Servicio Provincial de Extinción de Incendios y las Ag",
+   "buyer": "Presidencia de la Diputación Provincial de Zaragoza",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/32754-2026",
+   "wins": 1
+  },
+  {
+   "name": "CALZATURIFICIO FRATELLI SOLDINI S.P.A.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "CALZATURIFICIO PLAY SPORT s.r.l.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "CHATARD SAS",
+   "country": "",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-12-23",
+   "title": "France – Firefighting equipment – ACQUISITION D'EFFETS VESTIMENTAIRES ET D'ARTICLES ASSOCIES",
+   "buyer": "SDIS (17)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859586-2025",
+   "wins": 1
+  },
+  {
+   "name": "CODUPAL S.A.S",
+   "country": "",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-12-23",
+   "title": "France – Firefighting equipment – ACQUISITION D'EFFETS VESTIMENTAIRES ET D'ARTICLES ASSOCIES",
+   "buyer": "SDIS (17)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859586-2025",
+   "wins": 1
+  },
+  {
+   "name": "COMERCIAL ULSA,S.A",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-03",
+   "title": "Spain – Protective gear – La contratación del suministro de equipos de protección individual y equipos complementarios para el personal que participa en el operativo de extinción d",
+   "buyer": "Consejería de Medio Ambiente, Vivienda y Ordenación del Territorio de la Junta de Castilla y León",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/76251-2026",
+   "wins": 1
+  },
+  {
+   "name": "CONFEX MATEX (ausiliaria di La Griffe Srl)",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "CR CONFECCIONES RAMOS, SL",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-16",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Acuerdo Marco para el suministro de vestuario del personal del Servicio Provincial de Extinción de Incendios y las Ag",
+   "buyer": "Presidencia de la Diputación Provincial de Zaragoza",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/32754-2026",
+   "wins": 1
+  },
+  {
+   "name": "CURTIDOS GALAICOS, S.L.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-03",
+   "title": "Spain – Protective gear – La contratación del suministro de equipos de protección individual y equipos complementarios para el personal que participa en el operativo de extinción d",
+   "buyer": "Consejería de Medio Ambiente, Vivienda y Ordenación del Territorio de la Junta de Castilla y León",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/76251-2026",
+   "wins": 1
+  },
+  {
+   "name": "CZECH IMAGE GROUP s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-04",
+   "title": "Czechia – Advertising material – RUK – UK Point – Dynamický nákupní systém na nákup propagačních předmětů",
+   "buyer": "Univerzita Karlova",
+   "web": "https://www.czechimage.cz/cz/reklamni-predmety.html",
+   "url": "https://ted.europa.eu/en/notice/-/detail/577456-2025",
+   "wins": 1
+  },
+  {
+   "name": "CZM \"Intermag\" Sp. z o.o. (Lider konsorcjum)",
+   "country": "Poland",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-08-01",
+   "title": "Poland – Shirts – Dostawa koszul wyjściowych, służbowych i polowych",
+   "buyer": "Komenda Główna Straży Granicznej",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/505565-2025",
+   "wins": 1
+  },
+  {
+   "name": "Calzaturificio Fratelli Soldini S.p.A.in avvalimento con la società Picari Sh.P.K",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-03-23",
+   "title": "Italy – Security, fire-fighting, police and defence equipment – Fornitura di materiale di vestiario ed equipaggiamento per le esigenze della polizia di Stato.",
+   "buyer": "Ministero del'interno - dipartimento della pubblica sicurezza - direzione centrale dei servizi tecnico-logistici e della",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/196387-2026",
+   "wins": 1
+  },
+  {
+   "name": "Carl Ras A/S",
+   "country": "Denmark",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-10-16",
+   "title": "Denmark – Occupational clothing, special workwear and accessories – Udbud af arbejdstøj og sikkerhbedssko",
+   "buyer": "Danmarks Tekniske Universitet - DTU",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/681522-2025",
+   "wins": 1
+  },
+  {
+   "name": "Cooneen Defence Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-08-27",
+   "title": "Netherlands – Occupational clothing – Raamovereenkomst T-shirt NFP",
+   "buyer": "Ministerie van Defensie",
+   "web": "https://cooneengroup.com/",
+   "url": "https://ted.europa.eu/en/notice/-/detail/559608-2025",
+   "wins": 1
+  },
+  {
+   "name": "Cravattificio Bleve S.r.l.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-22",
+   "title": "Italy – Clothing, footwear, luggage articles and accessories – Fornitura di materiale vario di vestiario per le esigenze del corpo di Polizia penitenziaria",
+   "buyer": "Ministero della giustizia Dipartimento dell’amministrazione penitenziaria Direzione Generale per la gestione dei beni, d",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/617351-2025",
+   "wins": 1
+  },
+  {
+   "name": "Creativ Company Danmark A/S",
+   "country": "Denmark",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-10-20",
+   "title": "Denmark – Musical instruments, sport goods, games, toys, handicraft, art materials and accessories – 50.21 Skole-, hobby- og beskæftigelsesartikler - GENUDBUD 2",
+   "buyer": "Staten og Kommunernes Indkøbsservice A/S",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/688922-2025",
+   "wins": 1
+  },
+  {
+   "name": "DARLIM, S.L.U.",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-06-17",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Suministro, por el sistema de lotes, de EQUIPOS DE PROTECCIÓN INDIVIDUAL, para el personal de Ayuntamiento de Gijó",
+   "buyer": "Alcaldía del Ayuntamiento de Gijón",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/414953-2026",
+   "wins": 1
+  },
+  {
+   "name": "DEPORTES MASERO SL",
+   "country": "Spain",
+   "products": [
+    "sweat"
+   ],
+   "date": "2025-08-04",
+   "title": "Spain – Protective shirts or pants – Suministro de prendas de trabajo y equipos de protección individual para el personal del S.E.I.S del Ayto. de Almería.",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Almería",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/510351-2025",
+   "wins": 1
+  },
+  {
+   "name": "DEXIS SLOVAKIA s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-21",
+   "title": "Slovakia – Special workwear – Špeciálne pracovné odevy",
+   "buyer": "Záchranná služba Košice",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/774931-2025",
+   "wins": 1
+  },
+  {
+   "name": "DOS DE ARTE EDICIONES SL",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-12",
+   "title": "Spain – Printed books – Suministro de artículos para su comercialización en la tienda del Palau Güell, dividido en 7 lotes.",
+   "buyer": "DIPUTACIÓN DE BARCELONA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/18796-2026",
+   "wins": 1
+  },
+  {
+   "name": "Dublo S.r.l.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-22",
+   "title": "Italy – Clothing, footwear, luggage articles and accessories – Fornitura di materiale vario di vestiario per le esigenze del corpo di Polizia penitenziaria",
+   "buyer": "Ministero della giustizia Dipartimento dell’amministrazione penitenziaria Direzione Generale per la gestione dei beni, d",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/617351-2025",
+   "wins": 1
+  },
+  {
+   "name": "EXTREME GROUP Szumski Tomasz",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-12-12",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/827232-2025",
+   "wins": 1
+  },
+  {
+   "name": "F.I.T. di armando Diroma & C. S.a.s.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-22",
+   "title": "Italy – Clothing, footwear, luggage articles and accessories – Fornitura di materiale vario di vestiario per le esigenze del corpo di Polizia penitenziaria",
+   "buyer": "Ministero della giustizia Dipartimento dell’amministrazione penitenziaria Direzione Generale per la gestione dei beni, d",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/617351-2025",
+   "wins": 1
+  },
+  {
+   "name": "FAL CALZADOS DE SEGURIDAD SA Y CALZADOS ROBUSTA SL, UNIÓN TEMPORAL DE EMPRESAS 6/2025",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-12-15",
+   "title": "Spain – Combat uniforms – Acuerdo Marco de adquisición de prendas de uniformidad, coordinación, almacenamiento, preparación, distribución y logística inversa de las peticiones de l",
+   "buyer": "Junta de Contratación del Ejército de Tierra",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/829785-2025",
+   "wins": 1
+  },
+  {
+   "name": "FAREX GROUP Sp. z o. o.",
+   "country": "Poland",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-04-09",
+   "title": "Poland – Shirts – Dostawa przedmiotów umundurowania i wyekwipowania (koszule, koszulobluzy, pasy, paski, dresy sportowe, swetry, szaliki i wyekwipowanie Szwadronu Kawalerii WP) dla",
+   "buyer": "Jednostka Wojskowa Nr 6021",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/243299-2026",
+   "wins": 1
+  },
+  {
+   "name": "FORTUNA TEXTILES I/E, S.L",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-11-13",
+   "title": "Spain – Synthetic woven fabrics – Suministro de tejidos para la confección de diferentes productos de ropa plana como colchas, fundas de almohada y colchones, mantas, protectores d",
+   "buyer": "Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P.",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/792054-2026",
+   "wins": 1
+  },
+  {
+   "name": "FUNDI-TROF, S.L.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-07-22",
+   "title": "Spain – T-shirts – Suministro material de promoción, publicidad y protocolo para las distintas concejalías del Ayuntamiento, ejecutado en 3 lotes.",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Armilla",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/479090-2025",
+   "wins": 1
+  },
+  {
+   "name": "FireCat Group, pametne rešitve za oblačila, d.o.o.",
+   "country": "Slovenia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-08-20",
+   "title": "Slovenia – Outerwear – JN 1/2025 UNIFORMA - Izdelava in dobava uniform",
+   "buyer": "MINISTRSTVO ZA FINANCE FINANČNA UPRAVA REPUBLIKE SLOVENIJE",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/544947-2025",
+   "wins": 1
+  },
+  {
+   "name": "Firma Poligraficzno-Introligatorska „UDZIAŁOWIEC” sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-08-04",
+   "title": "Poland – Advertising material – Wykonanie i dostawa materiałów promocyjnych z logo KSOW+, z logo Dożynek Województwa Mazowieckiego oraz z logo Mazowsza i informacją o 500 rocznicy ",
+   "buyer": "Województwo Mazowieckie",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/539576-2026",
+   "wins": 1
+  },
+  {
+   "name": "GAHN LOGISTICA GESTION Y CONSULTORIA,S.A.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-14",
+   "title": "Spain – Combat uniforms – Acuerdo Marco de adquisición de prendas de uniformidad, coordinación, almacenamiento, preparación, distribución y logística inversa de las peticiones de l",
+   "buyer": "Junta de Contratación del Ejército de Tierra",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/24120-2026",
+   "wins": 1
+  },
+  {
+   "name": "GOCOTEX, S.L.",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-07-01",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Suministro de los artículos de vestuario que se señalan, y que serán facilitadas a los componentes del Servicio de Pr",
+   "buyer": "Jefatura de Asuntos Económicos de la Guardia Civil",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/452546-2026",
+   "wins": 1
+  },
+  {
+   "name": "GRASSI SPA in avvalimento con la società CB-TEX S.r.l. in avvalimento TORAY TEXTILES EUROP",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-03-23",
+   "title": "Italy – Security, fire-fighting, police and defence equipment – Fornitura di materiale di vestiario ed equipaggiamento per le esigenze della polizia di Stato.",
+   "buyer": "Ministero del'interno - dipartimento della pubblica sicurezza - direzione centrale dei servizi tecnico-logistici e della",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/196387-2026",
+   "wins": 1
+  },
+  {
+   "name": "GRASSI SPA in avvalimento con la società CB-TEX S.r.l. in avvalimento ZTECH TEXTILE SRL e ",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-03-23",
+   "title": "Italy – Security, fire-fighting, police and defence equipment – Fornitura di materiale di vestiario ed equipaggiamento per le esigenze della polizia di Stato.",
+   "buyer": "Ministero del'interno - dipartimento della pubblica sicurezza - direzione centrale dei servizi tecnico-logistici e della",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/196387-2026",
+   "wins": 1
+  },
+  {
+   "name": "Goldhauben-Webe GmbH",
+   "country": "Austria",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-09-10",
+   "title": "Austria – Occupational clothing – Unisex-Dienstbekleidung (Mehrwegwäsche) für die Kepler Universitätsklinikum GmbH",
+   "buyer": "Kepler Universitätsklinikum GmbH",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/625276-2026",
+   "wins": 1
+  },
+  {
+   "name": "Haberkorn Deutschland GmbH & Co. KG",
+   "country": "Germany",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-09-24",
+   "title": "Germany – Industrial clothing – Rahmenvereinbarung Warnschutzkleidung BauR Gartenbau",
+   "buyer": "Landeshauptstadt München, Direktorium, Vergabestelle 1, SG 1",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/658502-2026",
+   "wins": 1
+  },
+  {
+   "name": "Hoffmann Iberia Quality Tools, S.L",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-03",
+   "title": "Spain – Protective gear – La contratación del suministro de equipos de protección individual y equipos complementarios para el personal que participa en el operativo de extinción d",
+   "buyer": "Consejería de Medio Ambiente, Vivienda y Ordenación del Territorio de la Junta de Castilla y León",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/76251-2026",
+   "wins": 1
+  },
+  {
+   "name": "Holik International s.r.o.(ausiliaria di NBC System Srl)",
+   "country": "Czechia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "Horst Krüger GmbH",
+   "country": "Germany",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-08-28",
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Funktions-/Poloshirts für die Polizei Baden-Württemberg",
+   "buyer": "Land Baden-Württemberg vertreten durch das Logistikzentrum Baden-Württemberg",
+   "web": "https://horst-krueger-gmbh.de/",
+   "url": "https://ted.europa.eu/en/notice/-/detail/560449-2025",
+   "wins": 1
+  },
+  {
+   "name": "I.C.S \"CB-TEX\" SRL (ausiliaria di Freedom Srl)",
+   "country": "MDA",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "IDÉ House of Brands AS",
+   "country": "Norway",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-07-14",
+   "title": "Norway – Advertising material – 25/00076 Framework agreement for the purchase of promotional items",
+   "buyer": "NIBIO, Norsk institutt for bioøkonomi",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/457138-2025",
+   "wins": 1
+  },
+  {
+   "name": "IPS Military Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-12-12",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/827232-2025",
+   "wins": 1
+  },
+  {
+   "name": "JK-System Logistyka Polska Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-11-03",
+   "title": "Poland – Ensembles – Dostawa odzieży roboczej dla pracowników Kancelarii Sejmu w latach 2025-2027",
+   "buyer": "Kancelaria Sejmu",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/726997-2025",
+   "wins": 1
+  },
+  {
+   "name": "JNL s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-21",
+   "title": "Slovakia – Special workwear – Špeciálne pracovné odevy",
+   "buyer": "Záchranná služba Košice",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/774931-2025",
+   "wins": 1
+  },
+  {
+   "name": "JOAN NOWICKI, SIUDA SP. z o.o.",
+   "country": "Poland",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-08-21",
+   "title": "Poland – Polo shirts – Zawarcie umowy ramowej na produkcję i dostawę koszulek POLO z krótkim rękawem na okres 36 miesięcy.",
+   "buyer": "KOMENDA GŁÓWNA POLICJI",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/547426-2025",
+   "wins": 1
+  },
+  {
+   "name": "Kreator Sp. z o.o., Sp.k.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-10",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/589571-2025",
+   "wins": 1
+  },
+  {
+   "name": "LA GRIFFE S.R.L.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "LS Targetum Sp. z o.o., Sp. k.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-10",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/589571-2025",
+   "wins": 1
+  },
+  {
+   "name": "LUVETI d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-09-22",
+   "title": "Croatia – Sweatshirts – Nabava vatrogasnih majica za gašenje šumskih požara",
+   "buyer": "HRVATSKA VATROGASNA ZAJEDNICA",
+   "web": "https://www.luveti.hr",
+   "url": "https://ted.europa.eu/en/notice/-/detail/651586-2026",
+   "wins": 1
+  },
+  {
+   "name": "LYRECO ESPAÑA S.A.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-03",
+   "title": "Spain – Protective gear – La contratación del suministro de equipos de protección individual y equipos complementarios para el personal que participa en el operativo de extinción d",
+   "buyer": "Consejería de Medio Ambiente, Vivienda y Ordenación del Territorio de la Junta de Castilla y León",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/76251-2026",
+   "wins": 1
+  },
+  {
+   "name": "La Griffe S.r.l in avvalimento con la società CB-TEX S.r.l.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-03-23",
+   "title": "Italy – Security, fire-fighting, police and defence equipment – Fornitura di materiale di vestiario ed equipaggiamento per le esigenze della polizia di Stato.",
+   "buyer": "Ministero del'interno - dipartimento della pubblica sicurezza - direzione centrale dei servizi tecnico-logistici e della",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/196387-2026",
+   "wins": 1
+  },
+  {
+   "name": "Lienza Industria Textil, S.L.U.",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-07-23",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – La adquisición de uniformes para guardias civiles embarazadas en su modalidad servicio y diario, para su uso por las ",
+   "buyer": "Jefatura de Asuntos Económicos de la Guardia Civil",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/510154-2026",
+   "wins": 1
+  },
+  {
+   "name": "Limarom 2000 S.R.L.",
+   "country": "Romania",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-03-23",
+   "title": "Romania – Polo shirts – Uniforme scolare",
+   "buyer": "SCOALA GIMNAZIALA NR. 1",
+   "web": "https://www.limarom.ro",
+   "url": "https://ted.europa.eu/en/notice/-/detail/199476-2026",
+   "wins": 1
+  },
+  {
+   "name": "Lovers S.r.l.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-22",
+   "title": "Italy – Clothing, footwear, luggage articles and accessories – Fornitura di materiale vario di vestiario per le esigenze del corpo di Polizia penitenziaria",
+   "buyer": "Ministero della giustizia Dipartimento dell’amministrazione penitenziaria Direzione Generale per la gestione dei beni, d",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/617351-2025",
+   "wins": 1
+  },
+  {
+   "name": "MANUEL OLIVERA RODRÍGUEZ SL",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-06-26",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Suministro y reposición de vestuario, equipamiento y calzado para la plantilla trabajadora de la Sociedad municipa",
+   "buyer": "Presidente de la Sociedad Municipal de Aparcamientos de Las Palmas de Gran Canaria, S.A. (SAGULPA)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/440475-2026",
+   "wins": 1
+  },
+  {
+   "name": "MAROM DOLPHIN LTD(ausiliaria di Primarmi Srl)",
+   "country": "ISR",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "MILENA BIS Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-08-06",
+   "title": "Poland – T-shirts – Zawarcia umowy ramowej na produkcję i dostawę koszulek z krótkim rękawem T-shirt",
+   "buyer": "KOMENDA GŁÓWNA POLICJI",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/514962-2025",
+   "wins": 1
+  },
+  {
+   "name": "MONROY SPORT, S.L.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-09",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Acuerdo marco para el suministro de ropa de trabajo a los centros de la Comunidad de Madrid",
+   "buyer": "Consejería de Economía, Hacienda y Empleo",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/13020-2026",
+   "wins": 1
+  },
+  {
+   "name": "Multiply Solutions Sweden AB",
+   "country": "Sweden",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-12-10",
+   "title": "Sweden – Printed matter and related products – Profilprodukter, profilkläder och giveaways",
+   "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859280-2026",
+   "wins": 1
+  },
+  {
+   "name": "NBC SYSTEM s.r.l",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "NORVIL, S.A.",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-05-15",
+   "title": "Spain – Outerwear – Suministro de vestuario laboral y complementos, por el sistema de lotes, para el personal del Ayuntamiento de Gijón/Xixón, sus Organismos Autónomos (FMCEYUP, FM",
+   "buyer": "Alcaldía del Ayuntamiento de Gijón",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/334357-2026",
+   "wins": 1
+  },
+  {
+   "name": "PALOMEQUE, S.L.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-09",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Acuerdo marco para el suministro de ropa de trabajo a los centros de la Comunidad de Madrid",
+   "buyer": "Consejería de Economía, Hacienda y Empleo",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/13020-2026",
+   "wins": 1
+  },
+  {
+   "name": "PICARI SH.PK (ausiliari di Calzaturificio soldini Spa)",
+   "country": "ALB",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "PPH Hantex Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-08-21",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/579879-2026",
+   "wins": 1
+  },
+  {
+   "name": "PRIMA ARMI SRL",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "PROTEC SOLANA S.L.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-16",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Acuerdo Marco para el suministro de vestuario del personal del Servicio Provincial de Extinción de Incendios y las Ag",
+   "buyer": "Presidencia de la Diputación Provincial de Zaragoza",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/32754-2026",
+   "wins": 1
+  },
+  {
+   "name": "Przedsiębiorstwo Odzieżowe DRWAL Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-10",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/589571-2025",
+   "wins": 1
+  },
+  {
+   "name": "RECIO, S.L.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-09",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Acuerdo marco para el suministro de ropa de trabajo a los centros de la Comunidad de Madrid",
+   "buyer": "Consejería de Economía, Hacienda y Empleo",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/13020-2026",
+   "wins": 1
+  },
+  {
+   "name": "REGAIN SAS",
+   "country": "",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-12-23",
+   "title": "France – Firefighting equipment – ACQUISITION D'EFFETS VESTIMENTAIRES ET D'ARTICLES ASSOCIES",
+   "buyer": "SDIS (17)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859586-2025",
+   "wins": 1
+  },
+  {
+   "name": "ROSENBAUER ESPAÑOLA, S.A.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-16",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Acuerdo Marco para el suministro de vestuario del personal del Servicio Provincial de Extinción de Incendios y las Ag",
+   "buyer": "Presidencia de la Diputación Provincial de Zaragoza",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/32754-2026",
+   "wins": 1
+  },
+  {
+   "name": "RUTEX TRADE, s.r.o.",
+   "country": "Slovakia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-11-23",
+   "title": "Slovakia – Occupational clothing – Pracovné a ochranné odevy",
+   "buyer": "Železnice Slovenskej republiky",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/812765-2026",
+   "wins": 1
+  },
+  {
+   "name": "Radar Leather Division s.r.l (ausiliaria di Freedom Srl)",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "Reindl Gesellschaft mbH, Textilfabrik, Gewerbepark 6, 4762 St. Willibald",
+   "country": "Austria",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-09-10",
+   "title": "Austria – Occupational clothing – Unisex-Dienstbekleidung (Mehrwegwäsche) für die Kepler Universitätsklinikum GmbH",
+   "buyer": "Kepler Universitätsklinikum GmbH",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/625276-2026",
+   "wins": 1
+  },
+  {
+   "name": "SAS BOCHE",
+   "country": "",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-12-23",
+   "title": "France – Firefighting equipment – ACQUISITION D'EFFETS VESTIMENTAIRES ET D'ARTICLES ASSOCIES",
+   "buyer": "SDIS (17)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859586-2025",
+   "wins": 1
+  },
+  {
+   "name": "SAVICAL PRESAFE S.L.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-03",
+   "title": "Spain – Protective gear – La contratación del suministro de equipos de protección individual y equipos complementarios para el personal que participa en el operativo de extinción d",
+   "buyer": "Consejería de Medio Ambiente, Vivienda y Ordenación del Territorio de la Junta de Castilla y León",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/76251-2026",
+   "wins": 1
+  },
+  {
+   "name": "SC REKORD SRL (ausiliaria di Calzaturificio Play Sport Srl)",
+   "country": "Romania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "SIA \"4work\"",
+   "country": "Latvia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-12-24",
+   "title": "Latvia – Clothing, footwear, luggage articles and accessories – Darba apavu, metinātāju apģērba, T-kreklu un cepuru piegāde RP SIA “Rīgas satiksme” darbinieku vajadzībām divu gadu ",
+   "buyer": "Rīgas pašvaldības sabiedrība ar ierobežotu atbildību \"Rīgas satiksme\"",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/901992-2026",
+   "wins": 1
+  },
+  {
+   "name": "SIA \"Almont\"",
+   "country": "Latvia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-12-24",
+   "title": "Latvia – Clothing, footwear, luggage articles and accessories – Darba apavu, metinātāju apģērba, T-kreklu un cepuru piegāde RP SIA “Rīgas satiksme” darbinieku vajadzībām divu gadu ",
+   "buyer": "Rīgas pašvaldības sabiedrība ar ierobežotu atbildību \"Rīgas satiksme\"",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/901992-2026",
+   "wins": 1
+  },
+  {
+   "name": "SIEL CONFECCIONES, S.L.",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-10-16",
+   "title": "Spain – Caps – Suministro de medios materiales con destino a las Entidades Locales de Castilla-La Mancha con agrupación de voluntarios de Protección Civil, beneficiarios de la conv",
+   "buyer": "Secretaría General de la Consejería de Hacienda, Administraciones Públicas y Transformación Digital de la Junta de Comun",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/682538-2025",
+   "wins": 1
+  },
+  {
+   "name": "SIOEN Nederland BV",
+   "country": "Netherlands",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-12-22",
+   "title": "Netherlands – Clothing, footwear, luggage articles and accessories – Poloshirts en Onderkleding",
+   "buyer": "politie",
+   "web": "https://www.sioen.com",
+   "url": "https://ted.europa.eu/en/notice/-/detail/853947-2025",
+   "wins": 1
+  },
+  {
+   "name": "SMI INT GROUP LTD",
+   "country": "United Kingdom",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-10-14",
+   "title": "The Provision of Corporate PPE and Clothing",
+   "buyer": "London Borough of Enfield",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/097094-2026",
+   "wins": 1
+  },
+  {
+   "name": "SOLUCIONES EMOGEST, S.L.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-03",
+   "title": "Spain – Protective gear – La contratación del suministro de equipos de protección individual y equipos complementarios para el personal que participa en el operativo de extinción d",
+   "buyer": "Consejería de Medio Ambiente, Vivienda y Ordenación del Territorio de la Junta de Castilla y León",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/76251-2026",
+   "wins": 1
+  },
+  {
+   "name": "SOURCE TACTICAL GEAR LTD EX SOURCE VAGABOND SYSTEM LTD",
+   "country": "ISR",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "SPEED PRESS Plus a.s.",
+   "country": "Czechia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-04",
+   "title": "Czechia – Advertising material – RUK – UK Point – Dynamický nákupní systém na nákup propagačních předmětů",
+   "buyer": "Univerzita Karlova",
+   "web": "https://www.speed-press.cz/",
+   "url": "https://ted.europa.eu/en/notice/-/detail/577456-2025",
+   "wins": 1
+  },
+  {
+   "name": "STEFICA SARL",
+   "country": "France",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-12-16",
+   "title": "France – Textile fabrics and related items – Acquisition d'objets et textiles publicitaires",
+   "buyer": "Département de la Haute-Saône",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/834871-2025",
+   "wins": 1
+  },
+  {
+   "name": "SUBOR Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-08-21",
+   "title": "Poland – Combat uniforms – Dostawa przedmiotów zaopatrzenia mundurowego.",
+   "buyer": "Służba Ochrony Państwa",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/579879-2026",
+   "wins": 1
+  },
+  {
+   "name": "SUMINISTRO SERIBOR, SL",
+   "country": "Spain",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-09-28",
+   "title": "Spain – Occupational clothing, special workwear and accessories – Suministro sucesivo por precios unitarios, mediante acuerdo marco con un único empresario, de la ropa de trabajo d",
+   "buyer": "Consellería del Medio Rural",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/664081-2026",
+   "wins": 1
+  },
+  {
+   "name": "Sapling Capital OÜ",
+   "country": "",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-05-11",
+   "title": "Latvia – Polo shirts – Polo kreklu iegāde",
+   "buyer": "Valsts aizsardzības loģistikas un iepirkumu centrs",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/319527-2026",
+   "wins": 1
+  },
+  {
+   "name": "Schöffel Sportbekleidung GmbH",
+   "country": "Germany",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-08-06",
+   "title": "Germany – Clothing, footwear, luggage articles and accessories – Combat-/Langarmshirts für die Polizei Baden-Württemberg",
+   "buyer": "Land Baden-Württemberg vertreten durch das Logistikzentrum Baden-Württemberg",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/514671-2025",
+   "wins": 1
+  },
+  {
+   "name": "Sim Italian Gloves S.r.l.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-22",
+   "title": "Italy – Clothing, footwear, luggage articles and accessories – Fornitura di materiale vario di vestiario per le esigenze del corpo di Polizia penitenziaria",
+   "buyer": "Ministero della giustizia Dipartimento dell’amministrazione penitenziaria Direzione Generale per la gestione dei beni, d",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/617351-2025",
+   "wins": 1
+  },
+  {
+   "name": "Smile Company, s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-04",
+   "title": "Czechia – Advertising material – RUK – UK Point – Dynamický nákupní systém na nákup propagačních předmětů",
+   "buyer": "Univerzita Karlova",
+   "web": "https://www.smile-online.cz/",
+   "url": "https://ted.europa.eu/en/notice/-/detail/577456-2025",
+   "wins": 1
+  },
+  {
+   "name": "Szycia24H Sp. z o.o.",
+   "country": "Poland",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-05-15",
+   "title": "Poland – Shirts – Dostawa przedmiotów umundurowania i wyekwipowania (koszule, koszulobluzy, pasy, paski, dresy sportowe, swetry, szaliki i wyekwipowanie Szwadronu Kawalerii WP) dla",
+   "buyer": "Jednostka Wojskowa Nr 6021",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/332743-2026",
+   "wins": 1
+  },
+  {
+   "name": "TELEGI S.R.L.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "TISMAIL SAS",
+   "country": "",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-12-23",
+   "title": "France – Firefighting equipment – ACQUISITION D'EFFETS VESTIMENTAIRES ET D'ARTICLES ASSOCIES",
+   "buyer": "SDIS (17)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859586-2025",
+   "wins": 1
+  },
+  {
+   "name": "TRADE COMPANY s.r.l",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "TRANGOWORLD, S.A.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-16",
+   "title": "Spain – Clothing, footwear, luggage articles and accessories – Acuerdo Marco para el suministro de vestuario del personal del Servicio Provincial de Extinción de Incendios y las Ag",
+   "buyer": "Presidencia de la Diputación Provincial de Zaragoza",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/32754-2026",
+   "wins": 1
+  },
+  {
+   "name": "Tailored Image Ltd",
+   "country": "Ireland",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-05-22",
+   "title": "Ireland – Industrial clothing – Supply and delivery of Uniform clothing",
+   "buyer": "Dublin Bus / Bus Atha Cliath",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/352872-2026",
+   "wins": 1
+  },
+  {
+   "name": "Tex Alliance SA",
+   "country": "Belgium",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-06-17",
+   "title": "Belgium – T-shirts and shirts – FRAMEWORK AGREEMENT SOFTSHELL JACKETS",
+   "buyer": "bpost",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/415212-2026",
+   "wins": 1
+  },
+  {
+   "name": "Tomex Group Kft.",
+   "country": "Hungary",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-07-24",
+   "title": "Hungary – Mineral water – Közfoglalkoztatotti munkaruha beszerzése 2025-28",
+   "buyer": "Országos Vízügyi Főigazgatóság",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/484267-2025",
+   "wins": 1
+  },
+  {
+   "name": "UAB \"BUTILORA\"",
+   "country": "",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-05-06",
+   "title": "Lithuania – Trousers – Aplinkos apsaugos valstybės kontrolės pareigūnų uniformų dalys",
+   "buyer": "Aplinkos apsaugos departamentas prie Aplinkos ministerijos",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/310570-2026",
+   "wins": 1
+  },
+  {
+   "name": "UAB „Omniteksas",
+   "country": "Lithuania",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-10-03",
+   "title": "Lithuania – T-shirts – Senojo CVP IS Nr. 595538 - Preliminarioji sutartis - V Pagrindinė sutartis",
+   "buyer": "Priešgaisrinės apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/648271-2025",
+   "wins": 1
+  },
+  {
+   "name": "UNIFEQ EUROPE Sp. z o. o.",
+   "country": "Poland",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-05-21",
+   "title": "Poland – Protective and safety clothing – Dostawa przedmiotów umundurowania i wyekwipowania – koszulobluza pod kamizelkę ochronną WS, kurtka puchowa WS, kurtka zimowa WS, sweter WS",
+   "buyer": "3 Regionalna Baza Logistyczna",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/349505-2026",
+   "wins": 1
+  },
+  {
+   "name": "UTE ANGEL GABARDOS GALINDO SUCESORES S.L Y BOINAS ELOSEGUI S.A",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-12-10",
+   "title": "Spain – Combat uniforms – Acuerdo Marco de adquisición de prendas de uniformidad, coordinación, almacenamiento, preparación, distribución y logística inversa de las peticiones de l",
+   "buyer": "Junta de Contratación del Ejército de Tierra",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/818327-2025",
+   "wins": 1
+  },
+  {
+   "name": "VABA-KER Kft.",
+   "country": "Hungary",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-01-16",
+   "title": "Hungary – Occupational clothing, special workwear and accessories – Munkaruházati pamut termékek beszerzése",
+   "buyer": "Magyar Közút Nonprofit Zártkörűen Működő Részvénytársaság",
+   "web": "https://www.bunzl.hu",
+   "url": "https://ted.europa.eu/en/notice/-/detail/33018-2026",
+   "wins": 1
+  },
+  {
+   "name": "VESTIMENTUM s.r.o.",
+   "country": "Czechia",
+   "products": [
+    "polo"
+   ],
+   "date": "2026-11-10",
+   "title": "Czechia – Polo shirts – Rámcová dohoda na dodávku polokošil pro příslušníky Celní správy České republiky",
+   "buyer": "Generální ředitelství cel",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/780657-2026",
+   "wins": 1
+  },
+  {
+   "name": "VOLKL GmbH Co.KG",
+   "country": "",
+   "products": [
+    "polo"
+   ],
+   "date": "2025-12-23",
+   "title": "France – Firefighting equipment – ACQUISITION D'EFFETS VESTIMENTAIRES ET D'ARTICLES ASSOCIES",
+   "buyer": "SDIS (17)",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859586-2025",
+   "wins": 1
+  },
+  {
+   "name": "Vallfirest Tecnologías Forestales, sl",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-02-03",
+   "title": "Spain – Protective gear – La contratación del suministro de equipos de protección individual y equipos complementarios para el personal que participa en el operativo de extinción d",
+   "buyer": "Consejería de Medio Ambiente, Vivienda y Ordenación del Territorio de la Junta de Castilla y León",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/76251-2026",
+   "wins": 1
+  },
+  {
+   "name": "Vega Holster S.r.l.",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-22",
+   "title": "Italy – Clothing, footwear, luggage articles and accessories – Fornitura di materiale vario di vestiario per le esigenze del corpo di Polizia penitenziaria",
+   "buyer": "Ministero della giustizia Dipartimento dell’amministrazione penitenziaria Direzione Generale per la gestione dei beni, d",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/617351-2025",
+   "wins": 1
+  },
+  {
+   "name": "Videtur AB",
+   "country": "Sweden",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-12-10",
+   "title": "Sweden – Printed matter and related products – Profilprodukter, profilkläder och giveaways",
+   "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859280-2026",
+   "wins": 1
+  },
+  {
+   "name": "Voky AB",
+   "country": "Sweden",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-12-10",
+   "title": "Sweden – Printed matter and related products – Profilprodukter, profilkläder och giveaways",
+   "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/859280-2026",
+   "wins": 1
+  },
+  {
+   "name": "Volker Gonschorek & Co. GmbH",
+   "country": "Germany",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-03",
+   "title": "Germany – T-shirts – Funktionsshirts, Sportbekleidung, Rahmenvereinbarungen",
+   "buyer": "Bw Bekleidungsmanagement GmbH",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/573678-2025",
+   "wins": 1
+  },
+  {
+   "name": "WENAAS WORKWEAR AS",
+   "country": "Norway",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-08-14",
+   "title": "Norway – Clothing, footwear, luggage articles and accessories – Clothing for prisoners and detainees",
+   "buyer": "Politiets fellestjenester",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/563491-2026",
+   "wins": 1
+  },
+  {
+   "name": "Wunsch&Rudolph e.K.",
+   "country": "Germany",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-09-03",
+   "title": "Germany – T-shirts – Funktionsshirts, Sportbekleidung, Rahmenvereinbarungen",
+   "buyer": "Bw Bekleidungsmanagement GmbH",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/573678-2025",
+   "wins": 1
+  },
+  {
+   "name": "ZUCCHETTI TESSITURA S.R.L.(ausiliaria di Freedom Srl)",
+   "country": "Italy",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2025-11-06",
+   "title": "Italy – Bullet-proof vests – Procedura aperta campionata, suddivisa in 9 lotti funzionali, per l'acquisto di equipaggiamento speciale e di vestiario occorrente per il personale del",
+   "buyer": "Ministero dell'Interno - Dipartimento della Pubblica Sicurezza - Direzione Centrale dei Servizi Tecnico-Logistici e dell",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/737063-2025",
+   "wins": 1
+  },
+  {
+   "name": "taber, s.a.",
+   "country": "Spain",
+   "products": [
+    "tshirt"
+   ],
+   "date": "2026-11-13",
+   "title": "Spain – Synthetic woven fabrics – Suministro de tejidos para la confección de diferentes productos de ropa plana como colchas, fundas de almohada y colchones, mantas, protectores d",
+   "buyer": "Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P.",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/792054-2026",
+   "wins": 1
+  }
+ ],
+ "ukWins": [
+  {
+   "name": "SMI INT GROUP LTD",
+   "country": "United Kingdom",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-10-14",
+   "title": "The Provision of Corporate PPE and Clothing",
+   "buyer": "London Borough of Enfield",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/097094-2026"
+  }
+ ]
+}
