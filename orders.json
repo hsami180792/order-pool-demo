@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-31T09:42Z",
+ "updated": "2026-12-31T09:48Z",
  "log": [
   "TED open orders: 30 notices",
-  "UK tender: 352 releases read, 0 match",
+  "UK tender: 352 releases read, 1 match",
   "TED awards: 364 notices",
-  "UK award: 2935 releases read, 1 match",
-  "238 winning companies; 316 rows without a company form left out"
+  "UK award: 2935 releases read, 9 match",
+  "251 winning companies; 324 rows without a company form left out",
+  "Company websites: 18 read, 0 have a supplier or sourcing page",
+  "Web search: off (no BRAVE_KEY secret)"
  ],
  "orders": [
   {
@@ -20,6 +22,7 @@
    "value": null,
    "currency": "",
    "text": "1. Postępowanie o udzielenie zamówienia publicznego prowadzone jest w trybie przetargu nieograniczonego, na podstawie art. 132 ustawy z dnia 11 września 2019 r. Prawo zamówień publicznych (t.j. Dz. U. z 2026 r., poz. 793), zwanej dalej „ustawą Pzp”, przepisów wykonawczych wydanych na jej podstawie oraz Kodeksu Cywilnego. W zakresie nieuregulowanym niniejszą SWZ zastosowanie mają przepisy ustawy Pzp. 2. Zamawiający, zgodnie z art. 139 ustawy Pzp, przewiduje odwróconą kolejność czynności, tj. może",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/865444-2026"
@@ -36,6 +39,7 @@
    "value": null,
    "currency": "",
    "text": "Przedmiotem zamówienia jest dostawa elementów umundurowania leśnika na potrzeby jednostek organizacyjnych Lasów Państwowych na terenie RP. Opis przedmiotu zamówienia został zawarty w załączniku nr 2 do SWZ. Ilości asortymentu określono w Załączniku nr 1 (formularz ofertowy). Podane ilości przedmiotu zamówienia stanowią maksymalne ilości przedmiotu zamówienia, jakie może zamówić Zamawiający i służą do porównania i oceny ofert. Warunki realizacji zamówienia zawarto w Załączniku nr 10 do SWZ - proj",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/864246-2026"
@@ -52,6 +56,7 @@
    "value": 386000,
    "currency": "EUR",
    "text": "La adquisición, con cargo al ejercicio presupuestario 2027 y 2028, de la uniformidad, material y equipos necesarios para dotar al personal especialista del Servicio de desactivación de explosivos y subsuelo en adelante SEDEX NRBQ (TEDAX) y SUBSUELO de la Guardia Civil. LOTE 1: Prendas antiestáticas SEDEX NRBQ (TEDAX). LOTE 2: Uniforme ignífugo Sedex Nrbq (TEDAX). LOTE 3: Cazadora técnica Sedex Nrbq (TEDAX). LOTE 4: Monos Sedex Nrbq (SUBSUELO) LOTE 5: Kit de arrastre Sedex Nrbq (TEDAX)",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/835429-2026"
@@ -66,9 +71,10 @@
    ],
    "deadline": "2027-01-11",
    "date": "2026-11-25",
-   "value": 9,
+   "value": null,
    "currency": "EUR",
    "text": "Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/820171-2026"
@@ -85,6 +91,7 @@
    "value": null,
    "currency": "",
    "text": "Przedmiotem zamówienia jest dostawa elementów umundurowania leśnika na potrzeby jednostek organizacyjnych Lasów Państwowych na terenie RP. Opis przedmiotu zamówienia został zawarty w załączniku nr 2 do SWZ. Ilości asortymentu określono w Załączniku nr 1 (formularz ofertowy). Podane ilości przedmiotu zamówienia stanowią maksymalne ilości przedmiotu zamówienia, jakie może zamówić Zamawiający i służą do porównania i oceny ofert. Warunki realizacji zamówienia zawarto w Załączniku nr 10 do SWZ - proj",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/910318-2026"
@@ -101,9 +108,27 @@
    "value": 515000,
    "currency": "EUR",
    "text": "Aanbesteding voor de levering en het beheer van representatieve bedrijfskleding voor vrijwilligers en optioneel medewerkers met een publieksfunctie. SKD beoogt met deze aanbesteding een betrouwbare, duurzame en gebruiksvriendelijke totaaloplossing te realiseren. De raamovereenkomst heeft een geraamde waarde van ca. EUR 515.000,- uitgaande van de maximale contractduur van zes (6) jaren. Hiernaast heeft de raamovereenkomst een maximale waarde van EUR 600.000,-. Bovenstaande waarden zijn geraamd en",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/753783-2026"
+  },
+  {
+   "title": "Personal Protective Equipment Framework",
+   "buyer": "Scottish Government",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "deadline": "2027-01-13",
+   "date": "2026-11-27",
+   "value": 700000,
+   "currency": "GBP",
+   "text": "The Scottish Government, acting through Marine Directorate, invites tenders for a Framework Agreement for the supply of personal protective equipment (PPE) as part of Marine Directorate’s commitment to meeting health and safety requirements for its staff.\nThis will be a single party supply Framework agreement.",
+   "pieces": null,
+   "certs": [],
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112584-2026"
   },
   {
    "title": "Lithuania – Polo shirts – Vasariniai marškinėliai trump. rankovėmis (polo)",
@@ -117,6 +142,7 @@
    "value": null,
    "currency": "",
    "text": "Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt. Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt.",
+   "pieces": 980,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/866572-2026"
@@ -133,6 +159,7 @@
    "value": null,
    "currency": "",
    "text": "The aim of the procurement is to enter into a framework agreement with one tenderer for the delivery of promotional and gift items with a print and/or logo for NTNU. The products are used for events, distribution to students, collaboration partners, gifts for employees and for representation. The aim of the procurement is to enter into a framework agreement with one tenderer for the delivery of promotional and gift items with a print and/or logo for NTNU. The products are used for events, distri",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/820926-2026"
@@ -150,6 +177,7 @@
    "value": 4200000,
    "currency": "EUR",
    "text": "Fornitura di n. 120.000 magliette di tipo polo certificati come DPI di II categoria conformemente al regolamento UE 2016/425 PROCEDURA APERTA TELEMATICA PER L’AFFIDAMENTO DELLA FORNITURA DI N. 120.000 MAGLIETTE POLO CERTIFICATI COME DPI DI II CATEGORIA CONFORMEMENTE AL REGOLAMENTO UE 2016/425, DA AGGIUDICARE CON IL CRITERIO DELLA OFFERTA ECONOMICAMENTE PIU’ VANTAGGIOSA AI SENSI DELL’ART. 108, CO. 2 DEL D. LGS. 31 MARZO 2023, N. 36 E S.M.I.",
+   "pieces": 120000,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/739023-2026"
@@ -166,6 +194,7 @@
    "value": null,
    "currency": "",
    "text": "Przedmiotem zamówienia jest zawarcie umowy ramowej na dostawy upominków, materiałów promocyjnych, reklamowych, informacyjnych i eventowych (dalej również „Produkty”) na zasadach określonych w Umowie Ramowej oraz Zamówieniach Wykonawczych udzielanych na jej podstawie. Opis przedmiotu zamówienia, obejmujący katalog dostaw oraz wymagania dotyczące ich realizacji, określa Załącznik nr 1 do SWZ – Opis Przedmiotu Zamówienia (OPZ). Zasady przeprowadzania i udzielania Zamówień Wykonawczych oraz warunki ",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/887061-2026"
@@ -183,6 +212,7 @@
    "value": null,
    "currency": "",
    "text": "Lieferung von Kleidung einschließlich Schuhwerk sowie weiteren Ausstattungsgegenständen für die in die Thüringer Justizvollzugseinrichtungen aufgenommenen Gefangenen, Arrestierten und Untergebrachten anhand der Leistungsbeschreibung (LB GB 2027) im Haushaltsjahr 2027 Lieferung von Arbeitspullovern gemäß der Leistungsbeschreibung (LB) für die zu liefernde Kleidung und Ausstattung für die Thüringer Justizvollzugseinrichtungen im Haushaltsjahr 2027 (LB GB 2027) in den geforderten Mengen und Größen ",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/805267-2026"
@@ -199,6 +229,7 @@
    "value": 86950,
    "currency": "EUR",
    "text": "Доставка на униформено облекло с отличителен знак за служителите на Столичен инспекторат (370 души): 1. Сако есен/зима – прогнозно количество от 370 броя; 2. Сако пролет/лято - прогнозно количество от 370 броя; 3. Тениска с къс ръкав и якичка с копчета- тип поло тишърт (по два броя за служител) - прогнозно количество от 740 броя. Доставка на униформено облекло с отличителен знак за служителите на Столичен инспекторат (370 души): 1. Сако есен/зима – прогнозно количество от 370 броя; 2. Сако проле",
+   "pieces": 740,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/883722-2026"
@@ -216,6 +247,7 @@
    "value": null,
    "currency": "",
    "text": "Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός με Σκοπό τη Σύναψη Συμφωνίας Πλαίσιο για την Προμήθεια Ειδών Ιματισμού, Υπόδησης και Συναφών Ειδών Ανοικτός Διαγωνισμός",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/891055-2026"
@@ -232,6 +264,7 @@
    "value": 386000,
    "currency": "EUR",
    "text": "La adquisición, con cargo al ejercicio presupuestario 2027 y 2028, de la uniformidad, material y equipos necesarios para dotar al personal especialista del Servicio de desactivación de explosivos y subsuelo en adelante SEDEX NRBQ (TEDAX) y SUBSUELO de la Guardia Civil. LOTE 1: Prendas antiestáticas SEDEX NRBQ (TEDAX). LOTE 2: Uniforme ignífugo Sedex Nrbq (TEDAX). LOTE 3: Cazadora técnica Sedex Nrbq (TEDAX). LOTE 4: Monos Sedex Nrbq (SUBSUELO) LOTE 5: Kit de arrastre Sedex Nrbq (TEDAX)",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/868955-2026"
@@ -248,6 +281,7 @@
    "value": null,
    "currency": "",
    "text": "Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt. Vasariniai marškinėliai trump. rankovėmis (polo) preliminarus kiekis 980 vnt.",
+   "pieces": 980,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/883365-2026"
@@ -262,9 +296,10 @@
    ],
    "deadline": "2027-02-01",
    "date": "2026-12-24",
-   "value": 254762,
+   "value": 246314,
    "currency": "EUR",
    "text": "ΠΡΟΜΗΘΕΙΑ ΜΕΣΩΝ ΑΤΟΜΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ ΤΜΗΜΑ 1: Γάντια δερματοπάνινα (1.1) ζεύγος ΤΜΗΜΑ 2: Γάντια από PVC (1.2) ζεύγος ΤΜΗΜΑ 3: Γάντια από νιτρίλιο (1.3) ζεύγος ΤΜΗΜΑ 4: Γάντια από ύφασμα & νιτρίλιο (1.4) ζεύγος ΤΜΗΜΑ 5: Γάντια συγκολλητών (1.5) ζεύγος ΤΜΗΜΑ 6: Γάντια μονωτικά (1.6) ζεύγος ΤΜΗΜΑ 7: Γάντια δικυκλιστών (1.7) ζεύγος ΤΜΗΜΑ 8: Κράνος ασφαλείας (2.1) ΤΜΗΜΑ 9: Κράνος δικυκλιστών (2.2) ΤΜΗΜΑ 10: Κράνος με ασπίδιο από ηλεκτρικό τόξο (2.3) ΤΜΗΜΑ 11: Γυαλιά κλειστού τύπου googgles (3.1) ΤΜΗΜΑ",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/900229-2026"
@@ -281,6 +316,7 @@
    "value": 586665,
    "currency": "EUR",
    "text": "Procedimiento acuerdo marco Lote 1 Ropa de vestir, trabajo y complementos Lote 2 Calzado técnico lote 3 Calzado de trabajo Lote 4 prendas técnicas Lote 5 Prendas de punto",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/885217-2026"
@@ -298,6 +334,7 @@
    "value": 2432250,
    "currency": "EUR",
    "text": "Predmet nabave je odora za ovlaštene carinske službenike (majice, hlače ljetne, cipele niske, cipele brodarice, veste, kape vunene, košulje, rukavice, kombinezoni), u skladu s Pravilnikom o odorama i civilnoj odjeći ovlaštenih carinskih službenika Ministarstva financija, Carinske uprave (Narodne novine, broj 111/24 i 14/26) i Propisnicima, Troškovnicima, grupama i pojedinim artiklima unutar grupa te ostalim traženim uvjetima naznačenima u ovoj Dokumentaciji. Detaljan opis predmeta nabave nalazi ",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/885059-2026"
@@ -315,6 +352,7 @@
    "value": 4200000,
    "currency": "EUR",
    "text": "Fornitura di n. 120.000 magliette di tipo polo certificati come DPI di II categoria conformemente al regolamento UE 2016/425 6663102 - lotto 1",
+   "pieces": 120000,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/898010-2026"
@@ -331,6 +369,7 @@
    "value": 14200000,
    "currency": "EUR",
    "text": "Fornitura di complessive 400.000 magliette tipo polo in polipropilene 6930458 - lotto 1 - Fornitura di 400.000 magliette tipo polo",
+   "pieces": 400000,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/813801-2026"
@@ -347,6 +386,7 @@
    "value": null,
    "currency": "",
    "text": "Die vorliegende Ausschreibung soll zur Vergabe eines Auftrags zur Lieferung von Funktionsunterziehrollis für die Bayerische Polizei und die Bayerische Justiz führen. Bei dem Auftrag handelt es sich um eine Rahmenvereinbarung, die mit einem Wirtschaftsteilnehmer geschlossen wird. Weitere Informationen zum Auftrag sind den Vergabeunterlagen, insbesondere der Leistungsbeschreibung sowie dem Leistungskriterienkatalog des Vergabesystems zu entnehmen. Die vorliegende Ausschreibung soll zur Vergabe ein",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/867744-2026"
@@ -365,6 +405,7 @@
    "value": 8856478,
    "currency": "EUR",
    "text": "Predmetom zákazky je dodanie tovaru – Lesníckeho oblečenia. Podrobné vymedzenie predmetu zákazky je uvedené v súťažných podkladoch. Verejný obstarávateľ požaduje predložiť vzorky výrobkov. Predmetom zákazky je dodanie tovaru – Lesníckeho oblečenia. Podrobné vymedzenie predmetu zákazky je uvedené v súťažných podkladoch. Verejný obstarávateľ požaduje predložiť vzorky výrobkov.",
+   "pieces": null,
    "certs": [],
    "source": "EU TED",
    "url": "https://ted.europa.eu/en/notice/-/detail/910927-2026"
@@ -448,7 +489,7 @@
    "date": "2026-07-03",
    "title": "Croatia – Police uniforms – Odora civilne zaštite",
    "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
-   "web": "https://tril-strong.hr/",
+   "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
    "wins": 9
   },
@@ -461,9 +502,10 @@
    "date": "2026-09-22",
    "title": "Croatia – Trousers – Odora i obuća za ovlaštene carinske službenike",
    "buyer": "Ministarstvo financija, Carinska uprava",
-   "web": "https://www.hemco.hr/hr/",
+   "web": "https://galeb.hr",
    "url": "https://ted.europa.eu/en/notice/-/detail/652852-2026",
-   "wins": 8
+   "wins": 8,
+   "page": null
   },
   {
    "name": "SPLENDOR tekstil d.o.o.",
@@ -474,9 +516,10 @@
    "date": "2026-09-22",
    "title": "Croatia – Trousers – Odora i obuća za ovlaštene carinske službenike",
    "buyer": "Ministarstvo financija, Carinska uprava",
-   "web": "https://galeb.hr",
+   "web": "https://www.splendor-tekstil.hr",
    "url": "https://ted.europa.eu/en/notice/-/detail/652852-2026",
-   "wins": 8
+   "wins": 8,
+   "page": null
   },
   {
    "name": "HEMCO d.o.o.",
@@ -487,7 +530,7 @@
    "date": "2026-09-22",
    "title": "Croatia – Trousers – Odora i obuća za ovlaštene carinske službenike",
    "buyer": "Ministarstvo financija, Carinska uprava",
-   "web": "https://www.splendor-tekstil.hr",
+   "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/652852-2026",
    "wins": 7
   },
@@ -516,7 +559,8 @@
    "buyer": "Vězeňská služba České republiky",
    "web": "https://www.profesniuniformy.cz",
    "url": "https://ted.europa.eu/en/notice/-/detail/770557-2026",
-   "wins": 6
+   "wins": 6,
+   "page": null
   },
   {
    "name": "ALTOCOMM d.o.o.",
@@ -527,7 +571,7 @@
    "date": "2025-12-15",
    "title": "Croatia – Footwear – Odora i obuća za ovlaštene carinske službenike",
    "buyer": "Ministarstvo financija, Carinska uprava",
-   "web": "https://www.splendor-tekstil.hr",
+   "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/832078-2025",
    "wins": 6
   },
@@ -620,9 +664,10 @@
    "date": "2026-11-23",
    "title": "Slovakia – Occupational clothing – Pracovné a ochranné odevy",
    "buyer": "Železnice Slovenskej republiky",
-   "web": "",
+   "web": "https://rempo.sk/",
    "url": "https://ted.europa.eu/en/notice/-/detail/812439-2026",
-   "wins": 4
+   "wins": 4,
+   "page": null
   },
   {
    "name": "Arlen S.A.",
@@ -648,9 +693,10 @@
    "date": "2026-02-02",
    "title": "Czechia – Clothing, footwear, luggage articles and accessories – Výstroj pro strážníky Městské policie Hradec Králové",
    "buyer": "Statutární město Hradec Králové",
-   "web": "",
+   "web": "https://bartolini.cz",
    "url": "https://ted.europa.eu/en/notice/-/detail/72208-2026",
-   "wins": 4
+   "wins": 4,
+   "page": null
   },
   {
    "name": "TEXTIL DISTRIBUIDORA S.A.",
@@ -771,7 +817,8 @@
    "buyer": "Consellería del Medio Rural",
    "web": "http://www.xunta.gal/medio-rural/perfil-do-contratante",
    "url": "https://ted.europa.eu/en/notice/-/detail/751668-2026",
-   "wins": 3
+   "wins": 3,
+   "page": null
   },
   {
    "name": "ALBAZUL SERVICIOS INTEGRALES SA",
@@ -1003,9 +1050,10 @@
    "date": "2025-11-10",
    "title": "Romania – T-shirts – Imbracaminte sportiva, articole de voiaj si accesorii pentru loturile de rugby ale Federatiei Române de Rugby",
    "buyer": "FEDERATIA ROMANA DE RUGBY",
-   "web": "",
+   "web": "https://www.terrasport-tenisclub.ro/",
    "url": "https://ted.europa.eu/en/notice/-/detail/741890-2025",
-   "wins": 3
+   "wins": 3,
+   "page": null
   },
   {
    "name": "VAVI s.r.o.",
@@ -1190,7 +1238,8 @@
    "buyer": "Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos",
    "web": "www.teksnija.lt",
    "url": "https://ted.europa.eu/en/notice/-/detail/896707-2026",
-   "wins": 2
+   "wins": 2,
+   "page": null
   },
   {
    "name": "CZM Intermag Sp. z o.o.",
@@ -1305,9 +1354,10 @@
    "date": "2026-01-26",
    "title": "Czechia – T-shirts – GŘ OL – dodávky triček a mikin",
    "buyer": "Vězeňská služba České republiky",
-   "web": "",
+   "web": "https://www.jamel-fashion.com",
    "url": "https://ted.europa.eu/en/notice/-/detail/53452-2026",
-   "wins": 2
+   "wins": 2,
+   "page": null
   },
   {
    "name": "MAX-EL Sp. z o. o",
@@ -1359,7 +1409,8 @@
    "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
    "web": "https://www.rost-sport.hr/",
    "url": "https://ted.europa.eu/en/notice/-/detail/815405-2026",
-   "wins": 2
+   "wins": 2,
+   "page": null
   },
   {
    "name": "SPECIAL PRO FORCE 1 s.r.o.",
@@ -1398,7 +1449,8 @@
    "buyer": "Aplinkos apsaugos departamentas prie Aplinkos ministerijos",
    "web": "https://audimas.supply/",
    "url": "https://ted.europa.eu/en/notice/-/detail/310570-2026",
-   "wins": 2
+   "wins": 2,
+   "page": null
   },
   {
    "name": "Anatex, s.r.o.",
@@ -1561,9 +1613,10 @@
    "date": "2025-09-19",
    "title": "Germany – Outerwear – 2025-0361 Rahmenvereinbarung über die Lieferung von T-Shirts, Sweatshirts und Polohemden mit Bestickung",
    "buyer": "Einkauf der Stadt Duisburg (10-31)",
-   "web": "",
+   "web": "http://www.webo-druck.de",
    "url": "https://ted.europa.eu/en/notice/-/detail/613251-2025",
-   "wins": 1
+   "wins": 1,
+   "page": null
   },
   {
    "name": "A la Carte Uniforms OÜ",
@@ -2007,6 +2060,19 @@
    "wins": 1
   },
   {
+   "name": "Arco Limited",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026",
+   "wins": 1
+  },
+  {
    "name": "Azzcon Group i Sverige AB",
    "country": "Sweden",
    "products": [
@@ -2184,7 +2250,7 @@
    "date": "2025-09-04",
    "title": "Czechia – Advertising material – RUK – UK Point – Dynamický nákupní systém na nákup propagačních předmětů",
    "buyer": "Univerzita Karlova",
-   "web": "https://www.czechimage.cz/cz/reklamni-predmety.html",
+   "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/577456-2025",
    "wins": 1
   },
@@ -2228,6 +2294,19 @@
    "wins": 1
   },
   {
+   "name": "Contact Left Limited",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-10-01",
+   "title": "Stationwear & Associated Products",
+   "buyer": "Merseyside Fire and Rescue Authority",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/093042-2026",
+   "wins": 1
+  },
+  {
    "name": "Cooneen Defence Ltd",
    "country": "United Kingdom",
    "products": [
@@ -2238,7 +2317,8 @@
    "buyer": "Ministerie van Defensie",
    "web": "https://cooneengroup.com/",
    "url": "https://ted.europa.eu/en/notice/-/detail/559608-2025",
-   "wins": 1
+   "wins": 1,
+   "page": null
   },
   {
    "name": "Cravattificio Bleve S.r.l.",
@@ -2316,6 +2396,19 @@
    "buyer": "DIPUTACIÓN DE BARCELONA",
    "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/18796-2026",
+   "wins": 1
+  },
+  {
+   "name": "Diamond Industrial Supply Company Limited",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026",
    "wins": 1
   },
   {
@@ -2501,6 +2594,19 @@
    "wins": 1
   },
   {
+   "name": "Guthrie Group Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026",
+   "wins": 1
+  },
+  {
    "name": "Haberkorn Deutschland GmbH & Co. KG",
    "country": "Germany",
    "products": [
@@ -2550,6 +2656,20 @@
    "buyer": "Land Baden-Württemberg vertreten durch das Logistikzentrum Baden-Württemberg",
    "web": "https://horst-krueger-gmbh.de/",
    "url": "https://ted.europa.eu/en/notice/-/detail/560449-2025",
+   "wins": 1,
+   "page": null
+  },
+  {
+   "name": "Hunter Apparel Solutions Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-03",
+   "title": "C26072 Interim Workwear - Managed Service",
+   "buyer": "Kent and Medway Towns Fire Authority",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/104083-2026",
    "wins": 1
   },
   {
@@ -2631,6 +2751,19 @@
    "wins": 1
   },
   {
+   "name": "James Raeburn & Son Ltd (JRS Industrial Supplies)",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026",
+   "wins": 1
+  },
+  {
    "name": "Kreator Sp. z o.o., Sp.k.",
    "country": "Poland",
    "products": [
@@ -2680,7 +2813,8 @@
    "buyer": "HRVATSKA VATROGASNA ZAJEDNICA",
    "web": "https://www.luveti.hr",
    "url": "https://ted.europa.eu/en/notice/-/detail/651586-2026",
-   "wins": 1
+   "wins": 1,
+   "page": null
   },
   {
    "name": "LYRECO ESPAÑA S.A.",
@@ -2732,7 +2866,8 @@
    "buyer": "SCOALA GIMNAZIALA NR. 1",
    "web": "https://www.limarom.ro",
    "url": "https://ted.europa.eu/en/notice/-/detail/199476-2026",
-   "wins": 1
+   "wins": 1,
+   "page": null
   },
   {
    "name": "Lovers S.r.l.",
@@ -2904,6 +3039,19 @@
    "wins": 1
   },
   {
+   "name": "Prism Sportswear Limited",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026",
+   "wins": 1
+  },
+  {
    "name": "Przedsiębiorstwo Odzieżowe DRWAL Sp. z o.o.",
    "country": "Poland",
    "products": [
@@ -3021,6 +3169,19 @@
    "wins": 1
   },
   {
+   "name": "SBI TAC PRO LIMITED",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-24",
+   "title": "Tactical Operational Trousers & Tactical Operational Shirts",
+   "buyer": "Police And Crime Commissioner For Durham",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/111111-2026",
+   "wins": 1
+  },
+  {
    "name": "SC REKORD SRL (ausiliaria di Calzaturificio Play Sport Srl)",
    "country": "Romania",
    "products": [
@@ -3083,7 +3244,8 @@
    "buyer": "politie",
    "web": "https://www.sioen.com",
    "url": "https://ted.europa.eu/en/notice/-/detail/853947-2025",
-   "wins": 1
+   "wins": 1,
+   "page": null
   },
   {
    "name": "SMI INT GROUP LTD",
@@ -3133,7 +3295,7 @@
    "date": "2025-09-04",
    "title": "Czechia – Advertising material – RUK – UK Point – Dynamický nákupní systém na nákup propagačních předmětů",
    "buyer": "Univerzita Karlova",
-   "web": "https://www.speed-press.cz/",
+   "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/577456-2025",
    "wins": 1
   },
@@ -3224,7 +3386,7 @@
    "date": "2025-09-04",
    "title": "Czechia – Advertising material – RUK – UK Point – Dynamický nákupní systém na nákup propagačních předmětů",
    "buyer": "Univerzita Karlova",
-   "web": "https://www.smile-online.cz/",
+   "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/577456-2025",
    "wins": 1
   },
@@ -3320,6 +3482,19 @@
    "wins": 1
   },
   {
+   "name": "The Guthrie Group Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026",
+   "wins": 1
+  },
+  {
    "name": "Tomex Group Kft.",
    "country": "Hungary",
    "products": [
@@ -3330,6 +3505,19 @@
    "buyer": "Országos Vízügyi Főigazgatóság",
    "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/484267-2025",
+   "wins": 1
+  },
+  {
+   "name": "Trinity Workwear Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026",
    "wins": 1
   },
   {
@@ -3385,6 +3573,19 @@
    "wins": 1
   },
   {
+   "name": "Unico Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026",
+   "wins": 1
+  },
+  {
    "name": "VABA-KER Kft.",
    "country": "Hungary",
    "products": [
@@ -3395,7 +3596,8 @@
    "buyer": "Magyar Közút Nonprofit Zártkörűen Működő Részvénytársaság",
    "web": "https://www.bunzl.hu",
    "url": "https://ted.europa.eu/en/notice/-/detail/33018-2026",
-   "wins": 1
+   "wins": 1,
+   "page": null
   },
   {
    "name": "VESTIMENTUM s.r.o.",
@@ -3489,6 +3691,19 @@
    "wins": 1
   },
   {
+   "name": "VonWolf K9 Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-03",
+   "title": "Supply and Delivery of Clothing, PPE & Equipment for Dog Handlers, Kennel Staff and Police Dogs",
+   "buyer": "Scottish Police Authority",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/104141-2026",
+   "wins": 1
+  },
+  {
    "name": "WENAAS WORKWEAR AS",
    "country": "Norway",
    "products": [
@@ -3499,6 +3714,19 @@
    "buyer": "Politiets fellestjenester",
    "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/563491-2026",
+   "wins": 1
+  },
+  {
+   "name": "WM SUGDEN & SONS LTD",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-12-18",
+   "title": "Supply of Uniform & Workwear Including Station, Corporate & Workshop Wear",
+   "buyer": "Tyne and Wear Fire and Rescue Authority",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120408-2026",
    "wins": 1
   },
   {
@@ -3541,5 +3769,271 @@
    "wins": 1
   }
  ],
- "ukWins": []
+ "ukWins": [
+  {
+   "name": "WM SUGDEN & SONS LTD",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-12-18",
+   "title": "Supply of Uniform & Workwear Including Station, Corporate & Workshop Wear",
+   "buyer": "Tyne and Wear Fire and Rescue Authority",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120408-2026"
+  },
+  {
+   "name": "SBI TAC PRO LIMITED",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-24",
+   "title": "Tactical Operational Trousers & Tactical Operational Shirts",
+   "buyer": "Police And Crime Commissioner For Durham",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/111111-2026"
+  },
+  {
+   "name": "Bunzl Greenham",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "Unico Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "Guthrie Group Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "ASPIRE INDUSTRIAL SERVICES",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "HIghland Industrial Supplies",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "Trinity Workwear Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "Arco Limited",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "United Tooling Solutions T/A Scott Direct",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "James Raeburn & Son Ltd (JRS Industrial Supplies)",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "Workwear Express",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "The Guthrie Group Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "Prism Sportswear Limited",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "Diamond Industrial Supply Company Limited",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-20",
+   "title": "PPE, Workwear & Sportswear (APUC)",
+   "buyer": "APUC Limited",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/110088-2026"
+  },
+  {
+   "name": "Try and Lilly",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-04",
+   "title": "Traditional Uniform Cap Lot 1",
+   "buyer": "Police And Crime Commissioner For Durham",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/104786-2026"
+  },
+  {
+   "name": "VonWolf K9 Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-03",
+   "title": "Supply and Delivery of Clothing, PPE & Equipment for Dog Handlers, Kennel Staff and Police Dogs",
+   "buyer": "Scottish Police Authority",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/104141-2026"
+  },
+  {
+   "name": "GM Supplies & Distribution",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-03",
+   "title": "Supply and Delivery of Clothing, PPE & Equipment for Dog Handlers, Kennel Staff and Police Dogs",
+   "buyer": "Scottish Police Authority",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/104141-2026"
+  },
+  {
+   "name": "Hunter Apparel Solutions Ltd",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-11-03",
+   "title": "C26072 Interim Workwear - Managed Service",
+   "buyer": "Kent and Medway Towns Fire Authority",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/104083-2026"
+  },
+  {
+   "name": "Bunzl Greenham",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-10-20",
+   "title": "Workwear, PPE & Janitorial supply",
+   "buyer": "Be One Homes",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/098923-2026"
+  },
+  {
+   "name": "SMI INT GROUP LTD",
+   "country": "United Kingdom",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-10-14",
+   "title": "The Provision of Corporate PPE and Clothing",
+   "buyer": "London Borough of Enfield",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/097094-2026"
+  },
+  {
+   "name": "Contact Left Limited",
+   "country": "United Kingdom",
+   "products": [
+    "mixed"
+   ],
+   "date": "2026-10-01",
+   "title": "Stationwear & Associated Products",
+   "buyer": "Merseyside Fire and Rescue Authority",
+   "web": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/093042-2026"
+  }
+ ],
+ "webResults": []
 }
