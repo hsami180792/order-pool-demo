@@ -3541,18 +3541,5 @@
    "wins": 1
   }
  ],
- "ukWins": [
-  {
-   "name": "SMI INT GROUP LTD",
-   "country": "United Kingdom",
-   "products": [
-    "sweat"
-   ],
-   "date": "2026-10-14",
-   "title": "The Provision of Corporate PPE and Clothing",
-   "buyer": "London Borough of Enfield",
-   "web": "",
-   "url": "https://www.find-tender.service.gov.uk/Notice/097094-2026"
-  }
- ]
+ "ukWins": []
 }

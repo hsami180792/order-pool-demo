@@ -2,9 +2,11 @@
 
 EU:  TED Search API          https://api.ted.europa.eu/v3/notices/search
 UK:  Find a Tender (OCDS)    https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages
-No key and no AI. Writes orders.json, which the website reads.
+Company websites: public pages of recent winners, only where robots.txt allows it.
+Web:  Brave Search API, only if the repository secret BRAVE_KEY is set.
+No AI. Writes orders.json, which the website reads.
 """
-import json, re, time, datetime as dt, urllib.request, urllib.error, urllib.parse, pathlib
+import json, os, re, time, html, urllib.robotparser, datetime as dt, urllib.request, urllib.error, urllib.parse, pathlib
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "orders.json"
 TODAY = dt.date.today()
@@ -46,6 +48,46 @@ def ted(kind, query, fields, extra):
 def prods(codes, text):
     p = {CPV[c] for c in codes if c in CPV and c != "18330000"} | {k for k, w in WORDS.items() if re.search(w, text, re.I)}
     return sorted(p or ({"tshirt"} if "18330000" in codes else set()))
+def pieces(t):
+    m = [int(re.sub(r"\D", "", x)) for x in re.findall(r"(\d{1,3}(?:[.  ]\d{3})+|\d{3,7})\s*(?:pz|pezzi|szt|st[üu]ck|pieces|pcs|items|garments|magliette|capi|ks\b|kusů|unidades|prendas|vnt|бр|buc|polo|t-shirt)", t, re.I)]
+    return max((x for x in m if 100 <= x <= 5_000_000), default=None)
+def page(u, limit=400_000):
+    with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "order-pool-demo (+https://github.com/hsami180792/order-pool-demo)"}), timeout=12) as r:
+        if "html" not in r.headers.get("Content-Type", ""): return "", u
+        return r.read(limit).decode(r.headers.get_content_charset() or "utf8", "replace"), r.url
+SUP = re.compile(r"supplier|sourcing|procurement|vendor|lieferant|fournisseur|fornitori|dostawc|dodavatel|furnizor|dobavlja|toimittaj|leverant|proveedor|supply chain", re.I)
+def sites(win, old):
+    known = {w["name"]: w.get("page") for w in old.get("winners", []) if "page" in w}; read = found = 0; t0 = time.time()
+    for w in win:
+        if not w["web"]: continue
+        if w["name"] in known: w["page"] = known[w["name"]]; continue
+        if read >= 60 or time.time() - t0 > 400: continue
+        u = w["web"].strip(); u = u if u.startswith("http") else "https://" + u; read += 1; w["page"] = None
+        try:
+            b = urllib.parse.urlsplit(u); rp = urllib.robotparser.RobotFileParser(); rp.parse([])
+            try: rp.parse(page(f"{b.scheme}://{b.netloc}/robots.txt")[0].splitlines())
+            except Exception: pass
+            if not rp.can_fetch("order-pool-demo", u): continue
+            t, at = page(u); best = None
+            for h, x in re.findall(r"<a[^>]+href=[\"']([^\"'#]+)[\"'][^>]*>(.*?)</a>", t, re.I | re.S):
+                x = html.unescape(re.sub(r"<[^>]+>|\s+", " ", x)).strip()
+                full = urllib.parse.urljoin(at, h)
+                if SUP.search(x + " " + h) and full.startswith("http") and len(x) < 80: best = dict(url=full, text=x or "Supplier page"); break
+            w["page"] = best; found += bool(best); time.sleep(.3)
+        except Exception: pass
+    log.append(f"Company websites: {read} read, {found} have a supplier or sourcing page")
+def brave(old):
+    k = os.environ.get("BRAVE_KEY")
+    if not k: log.append("Web search: off (no BRAVE_KEY secret)"); return []
+    out = {}
+    for q in ["looking for manufacturer polo shirts bulk order", "request for quotation t-shirts sweatshirts knitwear supplier 2027", "looking for new garment suppliers Bangladesh knitwear brand", "uniform supplier contract awarded polo shirts 2026", "become a supplier clothing brand knitwear factory application"]:
+        try:
+            req = urllib.request.Request("https://api.search.brave.com/res/v1/web/search?" + urllib.parse.urlencode(dict(q=q, count=20, freshness="py")), headers={"X-Subscription-Token": k, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                for x in (json.load(r).get("web") or {}).get("results", []): out[x["url"]] = dict(title=re.sub(r"<[^>]+>", "", x.get("title", ""))[:160], text=re.sub(r"<[^>]+>", "", x.get("description", ""))[:300], url=x["url"], age=str(x.get("page_age") or "")[:10])
+            time.sleep(1.2)
+        except Exception as e: log.append(f"Web search failed: {type(e).__name__}"); break
+    log.append(f"Web search: {len(out)} results"); return list(out.values()) or old.get("webResults", [])
 def certs(t): return [c for c, w in CERT.items() if re.search(w, t, re.I)]
 def num(v):
     try: return round(float(v))
@@ -61,8 +103,9 @@ def uk(stage, days, budget):
             seen += 1; t = r.get("tender") or {}
             codes = {str((c or {}).get("id")) for c in [t.get("classification")] + [a for i in t.get("items") or [] for a in [i.get("classification")] + (i.get("additionalClassifications") or [])]}
             text = f"{t.get('title', '')} {t.get('description', '')} " + " ".join(l.get("description") or "" for l in t.get("lots") or [])
-            p = prods(codes, text)
-            if p and (codes & set(CPV) or any(c.startswith("18") for c in codes)): hits.append((r, t, p, text))
+            p = prods(codes, text); wear = any(c.startswith(("181", "182", "183", "3581")) for c in codes)
+            if wear and not p and re.search(r"uniform|workwear|clothing", text, re.I): p = ["mixed"]
+            if p and (wear or codes & set(CPV)): hits.append((r, t, p, text))
         url = (d.get("links") or {}).get("next")
     log.append(f"UK {stage}: {seen} releases read, {len(hits)} match{'' if not url else ' (time limit reached)'}"); return hits
 
@@ -76,13 +119,13 @@ def main():
         for n in ted("open orders", q + f"notice-type IN (cn-standard) AND deadline-receipt-tender-date-lot>={TODAY:%Y%m%d} SORT BY publication-date DESC", base + ["deadline-receipt-tender-date-lot"], ["description-lot", "description-proc", "estimated-value-lot", "estimated-value-cur-lot", "total-value", "quantity-lot"]):
             title = " ".join(flat(n.get("notice-title"))[:1]); desc = " ".join(flat(n.get("description-proc"))[:1] + flat(n.get("description-lot")))
             dl = sorted(x[:10] for x in flat(n.get("deadline-receipt-tender-date-lot")) if x[:10] >= TODAY.isoformat()); c = (flat(n.get("buyer-country")) or [""])[0]
-            vals = [v for v in map(num, flat(n.get("estimated-value-lot"))) if v]
-            if dl: orders[link(n)] = dict(title=title[:200], buyer=" ".join(flat(n.get("buyer-name"))[:1])[:120], country=C3.get(c, c), products=prods(flat(n.get("classification-cpv")), title + " " + desc), deadline=dl[0], date=str(n.get("publication-date", ""))[:10], value=sum(vals) or None, currency=(flat(n.get("estimated-value-cur-lot")) or [""])[0], text=desc[:500], certs=certs(desc), source="EU TED", url=link(n))
+            vals = [v for v in map(num, flat(n.get("estimated-value-lot"))) if v and v >= 1000]
+            if dl: orders[link(n)] = dict(title=title[:200], buyer=" ".join(flat(n.get("buyer-name"))[:1])[:120], country=C3.get(c, c), products=prods(flat(n.get("classification-cpv")), title + " " + desc), deadline=dl[0], date=str(n.get("publication-date", ""))[:10], value=sum(vals) or None, currency=(flat(n.get("estimated-value-cur-lot")) or [""])[0], text=desc[:500], pieces=pieces(title + " " + desc), certs=certs(desc), source="EU TED", url=link(n))
     except Exception as e: log.append(f"TED orders failed: {str(e)[:600]}")
     try:
         for r, t, p, text in uk("tender", 75, 600):
             dl = str((t.get("tenderPeriod") or {}).get("endDate") or "")[:10]; u = f"https://www.find-tender.service.gov.uk/Notice/{r.get('id', '')}"; v = t.get("value") or {}
-            if dl >= TODAY.isoformat(): orders[u] = dict(title=(t.get("title") or "")[:200], buyer=((r.get("buyer") or {}).get("name") or "")[:120], country="United Kingdom", products=p, deadline=dl, date=str(r.get("date", ""))[:10], value=num(v.get("amount")), currency=v.get("currency") or "", text=(t.get("description") or "")[:500], certs=certs(text), source="UK Find a Tender", url=u)
+            if dl >= TODAY.isoformat(): orders[u] = dict(title=(t.get("title") or "")[:200], buyer=((r.get("buyer") or {}).get("name") or "")[:120], country="United Kingdom", products=p, deadline=dl, date=str(r.get("date", ""))[:10], value=num(v.get("amount")), currency=v.get("currency") or "", text=(t.get("description") or "")[:500], pieces=pieces(text), certs=certs(text), source="UK Find a Tender", url=u)
     except Exception as e: log.append(f"UK orders failed: {str(e)[:300]}")
     ukw = {(r["name"], r["url"]): r for r in old.get("ukWins", [])}; rows = []
     try:
@@ -90,7 +133,7 @@ def main():
             title = " ".join(flat(n.get("notice-title"))[:1]); names, ct, web = flat(n.get("winner-name")), flat(n.get("winner-country")), flat(n.get("winner-internet-address"))
             for w in dict.fromkeys(names):
                 i = names.index(w); c = ct[i] if len(ct) == len(names) else (ct[0] if len(set(ct)) == 1 else "")
-                rows.append(dict(name=w, country=C3.get(c, c), products=prods(flat(n.get("classification-cpv")), title), date=str(n.get("publication-date", ""))[:10], title=title[:180], buyer=" ".join(flat(n.get("buyer-name"))[:1])[:120], web=web[i] if len(web) == len(names) else "", url=link(n)))
+                rows.append(dict(name=w, country=C3.get(c, c), products=prods(flat(n.get("classification-cpv")), title), date=str(n.get("publication-date", ""))[:10], title=title[:180], buyer=" ".join(flat(n.get("buyer-name"))[:1])[:120], web=web[0] if len(set(names)) == 1 and len(set(web)) == 1 else "", url=link(n)))
     except Exception as e: log.append(f"TED awards failed: {str(e)[:600]}")
     try:
         for r, t, p, text in uk("award", 10 if ukw else 100, 600):
@@ -113,7 +156,8 @@ def main():
     O = sorted((o for o in orders.values() if o["products"]), key=lambda o: o["deadline"])
     if not O: O = [o for o in old.get("orders", []) if o["deadline"] >= TODAY.isoformat()]
     if not win: win = old.get("winners", [])
-    OUT.write_text(json.dumps(dict(updated=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), log=log, orders=O, winners=win[:400], ukWins=keep), ensure_ascii=False, indent=1), "utf8")
+    win = win[:400]; sites(win, old); web = brave(old)
+    OUT.write_text(json.dumps(dict(updated=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), log=log, orders=O, winners=win, ukWins=keep, webResults=web), ensure_ascii=False, indent=1), "utf8")
     print("\n".join(log))
 
 main()
