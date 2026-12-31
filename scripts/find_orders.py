@@ -13,6 +13,7 @@ TODAY = dt.date.today()
 CPV = {"18331000": "tshirt", "18330000": "tshirt", "18333000": "polo", "18235300": "sweat"}
 WORDS = {"polo": r"\bpolo", "tshirt": r"\bt[- ]?shirt", "sweat": r"sweat ?shirt|\bhood(ie|ed)"}
 CERT = {"OEKO-TEX": r"oeko[- ]?tex", "GOTS": r"\bgots\b", "ISO 9001": r"iso ?9001", "BSCI": r"\bbsci\b", "Fair trade": r"fair[- ]?trade|fairer handel|faire[rn]? (handel|beschaffung)|\bilo\b"}
+SPEC = {"polypropylene or polyester fabric": r"polipropilen|polypropyl|polypropen|poliester|poly[eé]ster|polyamid", "protective clothing certificate": r"\bdpi\b|\bppe\b|2016/425|\bpsa\b|\boopp?\b|\bepi\b|personal protective|en iso 20471|warnschutz|hi[- ]?vis|high[- ]visib", "flame-resistant fabric": r"flame|flamm|ignifug|ignífug|trudnopal|fire[- ]resist|multinorm", "technical fabric": r"funktion|function(al)? shirt|merino|membran|antistat|technical fabric|tessuto tecnico|techni(que|cké)"}
 # Winners without a company form may be private persons, so they are left out.
 FORM = re.compile(r"\b(gmbh|mbh|ag|kg|kgaa|ohg|ug|e\.?k|ltd|limited|llp|plc|inc|corp|s\.?r\.?l\.?s?|s\.?p\.?a|s\.?a\.?s\.?u?|s\.?a\.?r\.?l|s\.?a|s\.?l\.?u?|s\.?n\.?c|b\.?v|n\.?v|a\.?b|a/?s|aps|oyj?|sp\.? ?z ?o\.? ?o|s\.?r\.?o|a\.?s|d\.?o\.?o|d\.?d|kft|zrt|bt|e?ood|ad|uab|sia|oü|ou|lda|eurl|group|company)\b\.?", re.I)
 C3 = dict(AUT="Austria", BEL="Belgium", BGR="Bulgaria", HRV="Croatia", CYP="Cyprus", CZE="Czechia", DNK="Denmark", EST="Estonia", FIN="Finland", FRA="France", DEU="Germany", GRC="Greece", HUN="Hungary", IRL="Ireland", ITA="Italy", LVA="Latvia", LTU="Lithuania", LUX="Luxembourg", MLT="Malta", NLD="Netherlands", POL="Poland", PRT="Portugal", ROU="Romania", SVK="Slovakia", SVN="Slovenia", ESP="Spain", SWE="Sweden", NOR="Norway", CHE="Switzerland", ISL="Iceland", GBR="United Kingdom", LIE="Liechtenstein")
@@ -88,6 +89,7 @@ def brave(old):
             time.sleep(1.2)
         except Exception as e: log.append(f"Web search failed: {type(e).__name__}"); break
     log.append(f"Web search: {len(out)} results"); return list(out.values()) or old.get("webResults", [])
+def special(t): return [c for c, w in SPEC.items() if re.search(w, t, re.I)]
 def certs(t): return [c for c, w in CERT.items() if re.search(w, t, re.I)]
 def num(v):
     try: return round(float(v))
@@ -120,12 +122,12 @@ def main():
             title = " ".join(flat(n.get("notice-title"))[:1]); desc = " ".join(flat(n.get("description-proc"))[:1] + flat(n.get("description-lot")))
             dl = sorted(x[:10] for x in flat(n.get("deadline-receipt-tender-date-lot")) if x[:10] >= TODAY.isoformat()); c = (flat(n.get("buyer-country")) or [""])[0]
             vals = [v for v in map(num, flat(n.get("estimated-value-lot"))) if v and v >= 1000]
-            if dl: orders[link(n)] = dict(title=title[:200], buyer=" ".join(flat(n.get("buyer-name"))[:1])[:120], country=C3.get(c, c), products=prods(flat(n.get("classification-cpv")), title + " " + desc), deadline=dl[0], date=str(n.get("publication-date", ""))[:10], value=sum(vals) or None, currency=(flat(n.get("estimated-value-cur-lot")) or [""])[0], text=desc[:500], pieces=pieces(title + " " + desc), certs=certs(desc), source="EU TED", url=link(n))
+            if dl: orders[link(n)] = dict(title=title[:200], buyer=" ".join(flat(n.get("buyer-name"))[:1])[:120], country=C3.get(c, c), products=prods(flat(n.get("classification-cpv")), title + " " + desc), deadline=dl[0], date=str(n.get("publication-date", ""))[:10], value=sum(vals) or None, currency=(flat(n.get("estimated-value-cur-lot")) or [""])[0], text=desc[:500], pieces=pieces(title + " " + desc), certs=certs(desc), special=special(title + " " + desc), source="EU TED", url=link(n))
     except Exception as e: log.append(f"TED orders failed: {str(e)[:600]}")
     try:
         for r, t, p, text in uk("tender", 75, 600):
             dl = str((t.get("tenderPeriod") or {}).get("endDate") or "")[:10]; u = f"https://www.find-tender.service.gov.uk/Notice/{r.get('id', '')}"; v = t.get("value") or {}
-            if dl >= TODAY.isoformat(): orders[u] = dict(title=(t.get("title") or "")[:200], buyer=((r.get("buyer") or {}).get("name") or "")[:120], country="United Kingdom", products=p, deadline=dl, date=str(r.get("date", ""))[:10], value=num(v.get("amount")), currency=v.get("currency") or "", text=(t.get("description") or "")[:500], pieces=pieces(text), certs=certs(text), source="UK Find a Tender", url=u)
+            if dl >= TODAY.isoformat(): orders[u] = dict(title=(t.get("title") or "")[:200], buyer=((r.get("buyer") or {}).get("name") or "")[:120], country="United Kingdom", products=p, deadline=dl, date=str(r.get("date", ""))[:10], value=num(v.get("amount")), currency=v.get("currency") or "", text=(t.get("description") or "")[:500], pieces=pieces(text), certs=certs(text), special=special(text), source="UK Find a Tender", url=u)
     except Exception as e: log.append(f"UK orders failed: {str(e)[:300]}")
     ukw = {(r["name"], r["url"]): r for r in old.get("ukWins", [])}; rows = []
     try:
@@ -153,7 +155,9 @@ def main():
     win = sorted(wins.values(), key=lambda w: (-w["wins"], -len(w["products"]), w["name"]))
     for w in win: del w["_u"]
     log.append(f"{len(win)} winning companies; {drop} rows without a company form left out")
-    O = sorted((o for o in orders.values() if o["products"]), key=lambda o: o["deadline"])
+    one = {}                                   # a corrected notice replaces the earlier one
+    for o in sorted(orders.values(), key=lambda o: (o["date"], o["deadline"])): one[(o["buyer"], re.sub(r"\W", "", o["title"].lower()))] = o
+    O = sorted((o for o in one.values() if o["products"]), key=lambda o: o["deadline"])
     if not O: O = [o for o in old.get("orders", []) if o["deadline"] >= TODAY.isoformat()]
     if not win: win = old.get("winners", [])
     win = win[:400]; sites(win, old); web = brave(old)
