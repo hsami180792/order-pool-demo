@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T09:51Z",
+ "updated": "2027-01-01T08:21Z",
  "log": [
   "TED open orders: 30 notices",
   "UK tender: 352 releases read, 1 match",
-  "TED awards: 364 notices",
-  "UK award: 210 releases read, 0 match",
+  "TED awards: 363 notices",
+  "UK award: 192 releases read, 0 match",
   "251 winning companies; 324 rows without a company form left out",
   "Company websites: 0 read, 0 have a supplier or sourcing page",
   "Web search: off (no BRAVE_KEY secret)"
