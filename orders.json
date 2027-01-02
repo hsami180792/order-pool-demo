@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T08:21Z",
+ "updated": "2027-01-02T07:45Z",
  "log": [
   "TED open orders: 30 notices",
   "UK tender: 352 releases read, 1 match",
-  "TED awards: 363 notices",
-  "UK award: 192 releases read, 0 match",
-  "251 winning companies; 324 rows without a company form left out",
+  "TED awards: 361 notices",
+  "UK award: 137 releases read, 0 match",
+  "251 winning companies; 323 rows without a company form left out",
   "Company websites: 0 read, 0 have a supplier or sourcing page",
   "Web search: off (no BRAVE_KEY secret)"
  ],
@@ -422,19 +422,6 @@
    "wins": 9
   },
   {
-   "name": "GALKO d.o.o.",
-   "country": "Croatia",
-   "products": [
-    "sweat"
-   ],
-   "date": "2026-07-03",
-   "title": "Croatia – Police uniforms – Odora civilne zaštite",
-   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
-   "web": "",
-   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
-   "wins": 9
-  },
-  {
    "name": "GALEB d.d.",
    "country": "Croatia",
    "products": [
@@ -447,6 +434,19 @@
    "url": "https://ted.europa.eu/en/notice/-/detail/652852-2026",
    "wins": 8,
    "page": null
+  },
+  {
+   "name": "GALKO d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2026-07-03",
+   "title": "Croatia – Police uniforms – Odora civilne zaštite",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/460285-2026",
+   "wins": 8
   },
   {
    "name": "SPLENDOR tekstil d.o.o.",
@@ -504,19 +504,6 @@
    "page": null
   },
   {
-   "name": "ALTOCOMM d.o.o.",
-   "country": "Croatia",
-   "products": [
-    "sweat"
-   ],
-   "date": "2025-12-15",
-   "title": "Croatia – Footwear – Odora i obuća za ovlaštene carinske službenike",
-   "buyer": "Ministarstvo financija, Carinska uprava",
-   "web": "",
-   "url": "https://ted.europa.eu/en/notice/-/detail/832078-2025",
-   "wins": 6
-  },
-  {
    "name": "TRANS-BLAN MOROSAN S.R.L.",
    "country": "Romania",
    "products": [
@@ -528,6 +515,19 @@
    "web": "",
    "url": "https://ted.europa.eu/en/notice/-/detail/708372-2026",
    "wins": 6
+  },
+  {
+   "name": "ALTOCOMM d.o.o.",
+   "country": "Croatia",
+   "products": [
+    "sweat"
+   ],
+   "date": "2025-12-15",
+   "title": "Croatia – Footwear – Odora i obuća za ovlaštene carinske službenike",
+   "buyer": "Ministarstvo financija, Carinska uprava",
+   "web": "",
+   "url": "https://ted.europa.eu/en/notice/-/detail/832078-2025",
+   "wins": 5
   },
   {
    "name": "INZEP CENTRUM, s.r.o.",
@@ -606,7 +606,7 @@
    "title": "Slovakia – Occupational clothing – Pracovné a ochranné odevy",
    "buyer": "Železnice Slovenskej republiky",
    "web": "https://rempo.sk/",
-   "url": "https://ted.europa.eu/en/notice/-/detail/812765-2026",
+   "url": "https://ted.europa.eu/en/notice/-/detail/812439-2026",
    "wins": 4,
    "page": null
   },
